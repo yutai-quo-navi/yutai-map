@@ -4018,7 +4018,7 @@
       ]
     },
     "jgroup": {
-      "revision": 100,
+      "revision": 104,
       "brands": [
         {
           "brand_name": "BACCANO",
@@ -4118,7 +4118,7 @@
         },
         {
           "brand_name": "つづみや",
-          "store_count": 2
+          "store_count": 1
         },
         {
           "brand_name": "てしごと家",
@@ -4133,6 +4133,10 @@
           "store_count": 5
         },
         {
+          "brand_name": "イチバのウラ",
+          "store_count": 1
+        },
+        {
           "brand_name": "スタミナ焼肉 ニューサンヤ",
           "store_count": 1
         },
@@ -4142,6 +4146,10 @@
         },
         {
           "brand_name": "マリナラ",
+          "store_count": 1
+        },
+        {
+          "brand_name": "ラムラック東京",
           "store_count": 1
         },
         {
@@ -4170,7 +4178,7 @@
         },
         {
           "brand_name": "吟醸マグロ",
-          "store_count": 6
+          "store_count": 7
         },
         {
           "brand_name": "大津SA",
