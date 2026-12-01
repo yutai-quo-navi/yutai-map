@@ -1,6 +1,6 @@
 {
   "source": "https://maps.zensho.co.jp/jp/shop.html",
-  "generated_at": "2026-11-23T23:50:53+09:00",
+  "generated_at": "2026-12-01T00:39:12+09:00",
   "eligible_filter": "shareholder_coupon",
   "brands": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "name": "すき家",
-      "eligible_store_count": 2011
+      "eligible_store_count": 2009
     },
     {
       "name": "なか卯",
@@ -25,7 +25,7 @@
     },
     {
       "name": "オリーブの丘",
-      "eligible_store_count": 69
+      "eligible_store_count": 70
     },
     {
       "name": "ココス",

@@ -1169,7 +1169,7 @@
       ]
     },
     "zensho": {
-      "revision": 28,
+      "revision": 31,
       "brands": [
         {
           "brand_name": "かつ庵",
@@ -1177,7 +1177,7 @@
         },
         {
           "brand_name": "すき家",
-          "store_count": 2011
+          "store_count": 2009
         },
         {
           "brand_name": "なか卯",
@@ -1193,7 +1193,7 @@
         },
         {
           "brand_name": "オリーブの丘",
-          "store_count": 69
+          "store_count": 70
         },
         {
           "brand_name": "ココス",

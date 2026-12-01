@@ -1,8 +1,89 @@
 {
   "version": 1,
-  "generated_at": "2026-11-23T23:50:53+09:00",
-  "event_count": 266,
+  "generated_at": "2026-12-01T00:39:12+09:00",
+  "event_count": 271,
   "events": [
+    {
+      "event_id": "e446948983be4d9be91c57a3f4b443adf3e87538",
+      "at": "2026-12-01T00:39:12+09:00",
+      "run_date": "2026-12-01",
+      "kind": "removed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:540",
+      "name": "すき家 泉南中小路店",
+      "address": "大阪府泉南市中小路2-383",
+      "brand_name": "すき家"
+    },
+    {
+      "event_id": "cd5f8c6fcadd44ce3830186409ed9ebcfe0d8409",
+      "at": "2026-12-01T00:39:12+09:00",
+      "run_date": "2026-12-01",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:5723",
+      "name": "かつ庵 八王子楢原店",
+      "address": "東京都八王子市楢原584番－1",
+      "brand_name": "かつ庵",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "東京都八王子市楢原町586-1",
+          "after": "東京都八王子市楢原584番－1"
+        }
+      ]
+    },
+    {
+      "event_id": "ada9c8e60f4b004d1e179eb33bf9f660ad2cd3c1",
+      "at": "2026-12-01T00:39:12+09:00",
+      "run_date": "2026-12-01",
+      "kind": "removed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:148",
+      "name": "すき家 4号郡山日和田店",
+      "address": "福島県郡山市日和田町字原12-110",
+      "brand_name": "すき家"
+    },
+    {
+      "event_id": "972b6db0493b81dddc6f0dbc34e8e0f1ea63a0f0",
+      "at": "2026-12-01T00:39:12+09:00",
+      "run_date": "2026-12-01",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6659",
+      "name": "オリーブの丘 秦野店",
+      "address": "神奈川県秦野市平沢518-1",
+      "brand_name": "オリーブの丘"
+    },
+    {
+      "event_id": "02e55c48ead366edbb9eeea15c7aa0c010ede7d5",
+      "at": "2026-12-01T00:39:12+09:00",
+      "run_date": "2026-12-01",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6631",
+      "name": "オリーブの丘 富谷明石台店",
+      "address": "宮城県富谷市明石台6-1-21",
+      "brand_name": "オリーブの丘",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "",
+          "after": "022-739-9202"
+        }
+      ]
+    },
     {
       "event_id": "f8c80b1f1781dc16c10f2692cffc09a411f40c1f",
       "at": "2026-11-23T23:50:53+09:00",
