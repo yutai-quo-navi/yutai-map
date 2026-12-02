@@ -1,15 +1,25 @@
 {
   "source": "https://www.create-restaurants.co.jp/",
-  "generated_at": "2026-11-01T14:19:10+09:00",
+  "generated_at": "2026-12-02T08:00:00+09:00",
   "rule": "Official restaurant search shareholder flag is not available",
   "shareholder_value_counts": {
-    "": 181,
-    "available": 840,
+    "": 184,
+    "available": 839,
     "aveilable": 1,
     "not available": 22
   },
-  "excluded_count": 203,
+  "excluded_count": 206,
   "stores": [
+    {
+      "store_id": "1598",
+      "name": "菜菜麻辣湯　イオンモール広島府中",
+      "reason": "eligibility_blank"
+    },
+    {
+      "store_id": "1595",
+      "name": "きづなすし 上野店",
+      "reason": "eligibility_blank"
+    },
     {
       "store_id": "1578",
       "name": "磯丸水産 栄女子大店",
@@ -221,6 +231,11 @@
       "reason": "eligibility_blank"
     },
     {
+      "store_id": "1431",
+      "name": "焼肉あぐり 前橋本店",
+      "reason": "eligibility_blank"
+    },
+    {
       "store_id": "1435",
       "name": "焼肉あぐり 新田庵",
       "reason": "eligibility_blank"
@@ -248,11 +263,6 @@
     {
       "store_id": "1440",
       "name": "焼肉あぐり あがつま店",
-      "reason": "eligibility_blank"
-    },
-    {
-      "store_id": "1431",
-      "name": "焼肉あぐり 前橋本店",
       "reason": "eligibility_blank"
     },
     {
@@ -363,11 +373,6 @@
     {
       "store_id": "1356",
       "name": "Bread&Coffee IKEDAYAMA 五反田駅前店",
-      "reason": "eligibility_blank"
-    },
-    {
-      "store_id": "1331",
-      "name": "GOTTA",
       "reason": "eligibility_blank"
     },
     {
@@ -631,13 +636,13 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1571",
-      "name": "そばと丼 よしの",
+      "store_id": "1572",
+      "name": "武蔵野うどん みよし",
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1572",
-      "name": "武蔵野うどん みよし",
+      "store_id": "1571",
+      "name": "そばと丼 よしの",
       "reason": "eligibility_blank"
     },
     {
@@ -661,6 +666,11 @@
       "reason": "eligibility_blank"
     },
     {
+      "store_id": "1573",
+      "name": "キッチン杏",
+      "reason": "eligibility_blank"
+    },
+    {
       "store_id": "1568",
       "name": "陳林",
       "reason": "eligibility_blank"
@@ -673,11 +683,6 @@
     {
       "store_id": "1570",
       "name": "グリル大那古や",
-      "reason": "eligibility_blank"
-    },
-    {
-      "store_id": "1573",
-      "name": "キッチン杏",
       "reason": "eligibility_blank"
     },
     {
@@ -696,8 +701,8 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "131",
-      "name": "長篠設楽原PA(下り）",
+      "store_id": "1603",
+      "name": "しゃぶ菜　イオンモール堺鉄砲町",
       "reason": "eligibility_blank"
     },
     {
@@ -706,8 +711,13 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1560",
-      "name": "そば処 伊吹おろし",
+      "store_id": "131",
+      "name": "長篠設楽原PA(下り）",
+      "reason": "eligibility_blank"
+    },
+    {
+      "store_id": "1562",
+      "name": "北近江のお食事処 北國堂",
       "reason": "eligibility_blank"
     },
     {
@@ -716,8 +726,8 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1562",
-      "name": "北近江のお食事処 北國堂",
+      "store_id": "1560",
+      "name": "そば処 伊吹おろし",
       "reason": "eligibility_blank"
     },
     {
@@ -766,13 +776,13 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1563",
-      "name": "高山ラーメン 関亭",
+      "store_id": "1564",
+      "name": "ながらうどん",
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1564",
-      "name": "ながらうどん",
+      "store_id": "1563",
+      "name": "高山ラーメン 関亭",
       "reason": "eligibility_blank"
     },
     {
@@ -838,6 +848,11 @@
     {
       "store_id": "1153",
       "name": "レフボン星が浦店",
+      "reason": "eligibility_blank"
+    },
+    {
+      "store_id": "1602",
+      "name": "しゃぶ菜 イオンレイクタウン越谷",
       "reason": "eligibility_blank"
     },
     {
