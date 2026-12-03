@@ -1307,7 +1307,7 @@
       ]
     },
     "foodlife": {
-      "revision": 957,
+      "revision": 960,
       "brands": [
         {
           "brand_name": "Sushi Avenue K's",
@@ -1323,7 +1323,7 @@
         },
         {
           "brand_name": "スシロー",
-          "store_count": 672
+          "store_count": 673
         },
         {
           "brand_name": "京樽",
@@ -1531,11 +1531,11 @@
       ]
     },
     "matsuya": {
-      "revision": 2,
+      "revision": 19,
       "brands": [
         {
           "brand_name": "松のや",
-          "store_count": 122
+          "store_count": 123
         },
         {
           "brand_name": "松のや・マイカリー食堂",
@@ -1551,7 +1551,7 @@
         },
         {
           "brand_name": "松屋・松のや",
-          "store_count": 473
+          "store_count": 488
         },
         {
           "brand_name": "松屋・松のや・マイカリー食堂",
@@ -3081,15 +3081,15 @@
       ]
     },
     "ringerhut": {
-      "revision": 2,
+      "revision": 5,
       "brands": [
         {
           "brand_name": "リンガーハット",
-          "store_count": 543
+          "store_count": 545
         },
         {
           "brand_name": "濵かつ",
-          "store_count": 80
+          "store_count": 81
         },
         {
           "brand_name": "長崎卓袱浜勝",
@@ -3098,7 +3098,7 @@
       ]
     },
     "hiday": {
-      "revision": 483,
+      "revision": 492,
       "brands": [
         {
           "brand_name": "ちょいのみ日高屋",
@@ -3126,7 +3126,7 @@
         },
         {
           "brand_name": "焼鳥日高",
-          "store_count": 27
+          "store_count": 28
         }
       ]
     },
@@ -3148,7 +3148,7 @@
       ]
     },
     "komeda": {
-      "revision": 1067,
+      "revision": 1069,
       "brands": [
         {
           "brand_name": "BAKERY ADEMOK",
@@ -3160,7 +3160,7 @@
         },
         {
           "brand_name": "おかげ庵",
-          "store_count": 20
+          "store_count": 21
         },
         {
           "brand_name": "コメダ珈琲店",
@@ -3168,7 +3168,7 @@
         },
         {
           "brand_name": "ジェリコ堂",
-          "store_count": 2
+          "store_count": 1
         },
         {
           "brand_name": "大餡吉日",
@@ -3181,7 +3181,7 @@
       ]
     },
     "dnh": {
-      "revision": 1245,
+      "revision": 1253,
       "brands": [
         {
           "brand_name": "エクセルシオール カフェ",
@@ -3197,7 +3197,7 @@
         },
         {
           "brand_name": "コッペ田島",
-          "store_count": 2
+          "store_count": 1
         },
         {
           "brand_name": "ドトール パークカフェ",
@@ -3209,7 +3209,7 @@
         },
         {
           "brand_name": "ドトールコーヒーショップ",
-          "store_count": 1036
+          "store_count": 1042
         },
         {
           "brand_name": "ドトールスタンド",
@@ -3217,7 +3217,7 @@
         },
         {
           "brand_name": "ドトール珈琲店",
-          "store_count": 19
+          "store_count": 20
         },
         {
           "brand_name": "ドトール珈琲農園",
@@ -3234,7 +3234,7 @@
       ]
     },
     "mos": {
-      "revision": 2413,
+      "revision": 2435,
       "brands": [
         {
           "brand_name": "あえん",
@@ -3254,7 +3254,7 @@
         },
         {
           "brand_name": "ミスタードーナツ",
-          "store_count": 1082
+          "store_count": 1086
         },
         {
           "brand_name": "モスド",
@@ -3262,7 +3262,7 @@
         },
         {
           "brand_name": "モスバーガー",
-          "store_count": 1302
+          "store_count": 1304
         },
         {
           "brand_name": "モスプレミアム",
@@ -3384,11 +3384,11 @@
       ]
     },
     "kura": {
-      "revision": 559,
+      "revision": 560,
       "brands": [
         {
           "brand_name": "くら寿司",
-          "store_count": 553
+          "store_count": 554
         },
         {
           "brand_name": "無添蔵",
@@ -3434,11 +3434,11 @@
       ]
     },
     "amiyaki": {
-      "revision": 213,
+      "revision": 216,
       "brands": [
         {
           "brand_name": "あみやき亭",
-          "store_count": 85
+          "store_count": 86
         },
         {
           "brand_name": "あみやき亭Plus",
@@ -3474,11 +3474,11 @@
         },
         {
           "brand_name": "レストランスエヒロ館",
-          "store_count": 13
+          "store_count": 12
         },
         {
           "brand_name": "和牛一頭買い焼肉スエヒロ館",
-          "store_count": 3
+          "store_count": 2
         },
         {
           "brand_name": "和牛焼肉ブラックホール",
@@ -3490,7 +3490,7 @@
         },
         {
           "brand_name": "焼肉スエヒロ館",
-          "store_count": 19
+          "store_count": 20
         },
         {
           "brand_name": "焼肉食べ放題 感激どんどん",
@@ -3605,7 +3605,7 @@
       ]
     },
     "gift": {
-      "revision": 317,
+      "revision": 322,
       "brands": [
         {
           "brand_name": "がっとん",
@@ -3621,11 +3621,11 @@
         },
         {
           "brand_name": "町田商店",
-          "store_count": 195
+          "store_count": 197
         },
         {
           "brand_name": "豚山",
-          "store_count": 57
+          "store_count": 58
         },
         {
           "brand_name": "赤みそ家",
@@ -3727,11 +3727,11 @@
       ]
     },
     "eternal": {
-      "revision": 707,
+      "revision": 708,
       "brands": [
         {
           "brand_name": "鳥貴族",
-          "store_count": 703
+          "store_count": 704
         }
       ]
     },
@@ -3770,7 +3770,7 @@
       ]
     },
     "tenallied": {
-      "revision": 133,
+      "revision": 135,
       "brands": [
         {
           "brand_name": "てんぐ大ホール",
@@ -3798,7 +3798,7 @@
         },
         {
           "brand_name": "湊や磯吉食堂",
-          "store_count": 32
+          "store_count": 30
         },
         {
           "brand_name": "神田屋",
@@ -3840,7 +3840,7 @@
       ]
     },
     "tenpos": {
-      "revision": 330,
+      "revision": 332,
       "brands": [
         {
           "brand_name": "THE漁師DON",
@@ -4329,7 +4329,7 @@
       ]
     },
     "wdi": {
-      "revision": 144,
+      "revision": 145,
       "brands": [
         {
           "brand_name": "うどん出汁酒場うつけ",
@@ -4345,7 +4345,7 @@
         },
         {
           "brand_name": "カプリチョーザ",
-          "store_count": 94
+          "store_count": 93
         },
         {
           "brand_name": "カリフォルニア・ピザ・キッチン",
@@ -4875,11 +4875,11 @@
       ]
     },
     "tanaka": {
-      "revision": 358,
+      "revision": 377,
       "brands": [
         {
           "brand_name": "串カツ田中",
-          "store_count": 356
+          "store_count": 363
         }
       ]
     },

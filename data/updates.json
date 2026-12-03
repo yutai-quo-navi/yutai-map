@@ -1,8 +1,922 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T12:36:29+09:00",
-  "event_count": 430,
+  "generated_at": "2026-12-03T14:32:00+09:00",
+  "event_count": 482,
   "events": [
+    {
+      "event_id": "f7101edb69143c791f11dbcd028ffd58e757e4de",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1010283",
+      "name": "ドトールコーヒーショップ 日立店",
+      "address": "茨城県日立市 幸町 １‐１５‐４",
+      "brand_name": "ドトールコーヒーショップ",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 36.588325,
+          "after": 36.588333
+        }
+      ]
+    },
+    {
+      "event_id": "a5aef59ea22852ed7bbc15a19c0ca80c67637e28",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1012573",
+      "name": "ドトールコーヒーショップ 稲毛駅前店",
+      "address": "千葉県千葉市稲毛区 小仲台 ２‐３‐１２",
+      "brand_name": "ドトールコーヒーショップ"
+    },
+    {
+      "event_id": "8ac7df54704f75c92565efa15ae95d10428bfbb9",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1012018",
+      "name": "ドトールコーヒーショップ 生田駅前店",
+      "address": "神奈川県川崎市多摩区 生田 ７‐８‐４",
+      "brand_name": "ドトールコーヒーショップ",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 35.611662,
+          "after": 35.611942
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 139.545307,
+          "after": 139.545581
+        }
+      ]
+    },
+    {
+      "event_id": "8795791230b7b85b23150eb864c9f572f566ee07",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1012561",
+      "name": "ドトールコーヒーショップ 札幌駅北口店",
+      "address": "北海道札幌市北区 北六条西 ４‐２‐７",
+      "brand_name": "ドトールコーヒーショップ"
+    },
+    {
+      "event_id": "7045370ac79f5f780704615b2f5a8312d386c63b",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:6010048",
+      "name": "ドトール珈琲店 渋谷道玄坂店",
+      "address": "東京都渋谷区 道玄坂 ２‐６‐１７ 渋東シネタワー ２Ｆ",
+      "brand_name": "ドトール珈琲店"
+    },
+    {
+      "event_id": "475256ee8b76bf4ac269c22d31366a55ef5ec363",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1012570",
+      "name": "ドトールコーヒーショップ 南池袋２丁目店",
+      "address": "東京都豊島区 南池袋 ２‐１５‐１２",
+      "brand_name": "ドトールコーヒーショップ"
+    },
+    {
+      "event_id": "4407ed12635f9a38e3603b2704840d2944247130",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1012568",
+      "name": "ドトールコーヒーショップ 南魚沼図書館店",
+      "address": "新潟県南魚沼市 六日町 １０１‐８",
+      "brand_name": "ドトールコーヒーショップ"
+    },
+    {
+      "event_id": "268be628bc3a33db9e4078354f16c43ae22cb854",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1012563",
+      "name": "ドトールコーヒーショップ 武蔵小杉店",
+      "address": "神奈川県川崎市中原区 小杉町 ３‐２６４‐３",
+      "brand_name": "ドトールコーヒーショップ"
+    },
+    {
+      "event_id": "1532e979c8096cab3ad3021eed4f281f49eb395b",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "removed",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:6010004",
+      "name": "コッペ田島 学芸大学駅前店",
+      "address": "東京都目黒区 鷹番 ３‐６‐１ 第一ストアービル",
+      "brand_name": "コッペ田島"
+    },
+    {
+      "event_id": "1063eede3f84f96c58a87b477ddd45d21f742a6c",
+      "at": "2026-12-03T14:32:00+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "dnh",
+      "issuer_code": "3087",
+      "issuer_name": "ドトール・日レスホールディングス",
+      "store_id": "official:dnh:1012571",
+      "name": "ドトールコーヒーショップ Ｙｕｉｎａｓ湯沢店",
+      "address": "秋田県湯沢市 材木町 ２‐１‐８０",
+      "brand_name": "ドトールコーヒーショップ"
+    },
+    {
+      "event_id": "e7db3acc6dbe0de32101a5766274b7f809349b77",
+      "at": "2026-12-03T14:29:33+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "komeda",
+      "issuer_code": "3543",
+      "issuer_name": "コメダホールディングス",
+      "store_id": "official:komeda:216",
+      "name": "コメダ珈琲店 本郷駅前店",
+      "address": "愛知県名古屋市名東区本郷２ー１３３",
+      "brand_name": "コメダ珈琲店",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "052-760-4199",
+          "after": "052-774-8080"
+        }
+      ]
+    },
+    {
+      "event_id": "c364890f7a79514b3c40de25b42287217b9ddaca",
+      "at": "2026-12-03T14:29:33+09:00",
+      "run_date": "2026-12-03",
+      "kind": "removed",
+      "issuer_id": "komeda",
+      "issuer_code": "3543",
+      "issuer_name": "コメダホールディングス",
+      "store_id": "official:komeda:4507",
+      "name": "ジェリコ堂 栄オアシス２１店",
+      "address": "愛知県名古屋市東区東桜１丁目１１−１オアシス２１　２９区画",
+      "brand_name": "ジェリコ堂"
+    },
+    {
+      "event_id": "961a57073e78e4e13003b9e84bde0483fee85af5",
+      "at": "2026-12-03T14:29:33+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "komeda",
+      "issuer_code": "3543",
+      "issuer_name": "コメダホールディングス",
+      "store_id": "official:komeda:828",
+      "name": "コメダ珈琲店 福岡天神南店",
+      "address": "福岡県福岡市中央区天神１ー２ー１コンフォートイン福岡天神１Ｆ",
+      "brand_name": "コメダ珈琲店",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "福岡県福岡市中央区天神１ー２ー１１１Ｆ",
+          "after": "福岡県福岡市中央区天神１ー２ー１コンフォートイン福岡天神１Ｆ"
+        }
+      ]
+    },
+    {
+      "event_id": "1a00d20109e1b9e6999ea2fb58b00541f775ecf3",
+      "at": "2026-12-03T14:29:33+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "komeda",
+      "issuer_code": "3543",
+      "issuer_name": "コメダホールディングス",
+      "store_id": "official:komeda:2026",
+      "name": "おかげ庵 箕面小野原店",
+      "address": "大阪府箕面市小野原西６丁目１１−１０",
+      "brand_name": "おかげ庵"
+    },
+    {
+      "event_id": "e8883b22a6894a81ffd341f56c7208287976dcdc",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002291",
+      "name": "松屋 野洲店（松のや併設）",
+      "address": "滋賀県野洲市市三宅2377番1",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "e74474f2175205bc363009c937ec8532a9d883d9",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002224",
+      "name": "松屋 8号長浜店（松のや併設）",
+      "address": "滋賀県長浜市小堀町402-1",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 35.383868,
+          "after": 35.383852
+        }
+      ]
+    },
+    {
+      "event_id": "e600bc2ba53aa96de704b5f027ee369395de99f5",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002622",
+      "name": "松屋 津島店（松のや併設）",
+      "address": "愛知県津島市埋田町1-53-1",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "e1641afac4c8994235b3de1b87214c587b3078b5",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002327",
+      "name": "松屋 千葉仁戸名店（松のや併設）",
+      "address": "千葉県千葉市中央区仁戸名町702－2",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "df7e787bd8527acd90a4771ddf1e151aecd50dd0",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000001865",
+      "name": "松屋 加古川野口町店",
+      "address": "兵庫県加古川市野口町坂元45-1",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 加古川野口町店 ※10月19日22時より一時閉店、10月27日9時オープン",
+          "after": "松屋 加古川野口町店"
+        }
+      ]
+    },
+    {
+      "event_id": "d82a19a20a160558286d72e52774ea3e4f19db26",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000804",
+      "name": "松屋 庄内店",
+      "address": "大阪府豊中市庄内西町2-22-10 幸栄ビル1F",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 庄内店 ※10月27日15時より一時閉店、11月9日15時オープン",
+          "after": "松屋 庄内店"
+        }
+      ]
+    },
+    {
+      "event_id": "d642f5f6c00800795071099ab5782a3f157b8f29",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000001769",
+      "name": "松屋 溝の口南口店",
+      "address": "神奈川県川崎市高津区久本1-4-10 TKBビル",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 35.595565,
+          "after": 35.595424
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 139.613482,
+          "after": 139.613634
+        }
+      ]
+    },
+    {
+      "event_id": "d3db61b2a9458b4e34b28249cdb41d54c594c4c3",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002316",
+      "name": "松屋 名取店（松のや併設）",
+      "address": "宮城県名取市田高字原270番1",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "d2a6bd70f4124e5b0fe64a561e7002027997f826",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002322",
+      "name": "松屋 まえばし赤城モール店（松のや併設）",
+      "address": "群馬県前橋市田口町字滝之前63",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "d2025483c8686090d22e3b524b9c6377df5826d3",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002608",
+      "name": "松屋 久喜菖蒲店（松のや併設）",
+      "address": "埼玉県久喜市菖蒲町菖蒲4011",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "c8d7ee516f4ea9f48c7bcf3024f190fd136495f7",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000342",
+      "name": "松屋 京王八王子店",
+      "address": "東京都八王子市東町1-1 DC東町ビル1F",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "東京都八王子市東町1-1-20 第6岩下ビル1F",
+          "after": "東京都八王子市東町1-1 DC東町ビル1F"
+        }
+      ]
+    },
+    {
+      "event_id": "c438cabf53e318e86d595a83e0d58b3251b2b1c7",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000272",
+      "name": "松屋 神田小川町店 ※12月18日15時閉店予定。ご愛顧ありがとうございました。",
+      "address": "東京都千代田区神田小川町2-1-15 1F・2F",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 神田小川町店",
+          "after": "松屋 神田小川町店 ※12月18日15時閉店予定。ご愛顧ありがとうございました。"
+        }
+      ]
+    },
+    {
+      "event_id": "bd71edcad14ae4510ca2249ebb3a60f12615c767",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000920",
+      "name": "松屋 北赤羽店",
+      "address": "東京都北区浮間3-1-38 近藤ビル",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 北赤羽店 ※10月23日15時より一時閉店、11月5日15時オープン",
+          "after": "松屋 北赤羽店"
+        }
+      ]
+    },
+    {
+      "event_id": "bcae21860500bfde622c5c7dce92311c233a650f",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002214",
+      "name": "松屋 都島友渕町店（松のや併設）",
+      "address": "大阪府大阪市都島区友渕町2-1-15",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.709104,
+          "after": 34.709087
+        }
+      ]
+    },
+    {
+      "event_id": "b9643e2909c80d0ac74f23a9f4673982c78e6a93",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002294",
+      "name": "松屋 旭川永山店（松のや併設）",
+      "address": "北海道旭川市永山3条10丁目2番6号",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "a22ad0dca1eaf8807da4de7398c44d5f73f3fe3b",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002278",
+      "name": "松屋 高崎島野町店（松のや併設）",
+      "address": "群馬県高崎市島野町984-1",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "a086dd94bf9c44f3d3e93255d116998fddf7a2b1",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000691",
+      "name": "松屋 大曽根北店",
+      "address": "愛知県名古屋市北区山田町25-22-36",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "愛知県名古屋市北区山田町4-72",
+          "after": "愛知県名古屋市北区山田町25-22-36"
+        },
+        {
+          "key": "postal_code",
+          "label": "郵便番号",
+          "before": "4620813",
+          "after": "4620810"
+        }
+      ]
+    },
+    {
+      "event_id": "8a927408dd8c6bc7ad56ecddaaa3c5b9eff07198",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002305",
+      "name": "松屋 可児店（松のや併設）",
+      "address": "岐阜県可児市坂戸字八幡前814番",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "8a837638d0a123f5ff042073607e52a53cef612f",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000187",
+      "name": "松屋 武蔵新城店",
+      "address": "神奈川県川崎市中原区上新城2-10-15 新城ロイヤルプラザ1F",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 武蔵新城店 ※10月29日15時より一時閉店、11月6日15時オープン",
+          "after": "松屋 武蔵新城店"
+        }
+      ]
+    },
+    {
+      "event_id": "88a476d3192ef424cd643b723d15b1685ddf8584",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002260",
+      "name": "松屋 仙台一番町店（松のや併設）",
+      "address": "宮城県仙台市青葉区一番町3-10-17 慶和ビル1F",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 38.259144,
+          "after": 38.259127
+        }
+      ]
+    },
+    {
+      "event_id": "7a25d973316cdc2d4bf13b33620185acfcc5676d",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000001913",
+      "name": "松屋 サテライト安城店（松のや併設）",
+      "address": "愛知県安城市住吉町荒曽根30-8",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "brand_name",
+          "label": "ブランド",
+          "before": "松屋",
+          "after": "松屋・松のや"
+        },
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 サテライト安城店",
+          "after": "松屋 サテライト安城店（松のや併設）"
+        }
+      ]
+    },
+    {
+      "event_id": "71dea83c7cf3930a689798a494ec6c2950921482",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000001753",
+      "name": "松屋 神栖店",
+      "address": "茨城県神栖市大野原2-22-1",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 神栖店 ※10月13日15時より一時閉店、10月22日15時オープン",
+          "after": "松屋 神栖店"
+        }
+      ]
+    },
+    {
+      "event_id": "68514fb617c200d8ece2dbea72021e6761987bc8",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002537",
+      "name": "松のや 小阪店",
+      "address": "大阪府東大阪市御厨栄町2-17-9",
+      "brand_name": "松のや",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松のや 小阪店 ※10月29日15時より一時閉店、11月10日15時オープン",
+          "after": "松のや 小阪店"
+        }
+      ]
+    },
+    {
+      "event_id": "5d7d1ee2025ba0ec05f3c438241e6ed6891fd505",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002326",
+      "name": "松屋 大川店（松のや併設）",
+      "address": "福岡県大川市大字榎津133-1",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "414c064229c8cc01a2a23a1183e34f7e14aeb42f",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002296",
+      "name": "松屋 倉敷大島店（松のや併設）",
+      "address": "岡山県倉敷市大島51-1",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "40b9fa88aabe1aa1f0a87bed8cc8c235468d970e",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002590",
+      "name": "松のや 新綱島店",
+      "address": "神奈川県横浜市港北区綱島東一丁目8番７号HANARE北",
+      "brand_name": "松のや"
+    },
+    {
+      "event_id": "36d72f8567c8c647a83998241214bfcdd91462d9",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000001844",
+      "name": "松屋 平塚北金目店",
+      "address": "神奈川県平塚市北金目2-4-33",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 平塚北金目店 ※10月13日15時より一時閉店、10月22日15時オープン",
+          "after": "松屋 平塚北金目店"
+        }
+      ]
+    },
+    {
+      "event_id": "3287a625e47a2d08dea9d1cb8f93433c88bd1fde",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002610",
+      "name": "松屋 大正駅前店",
+      "address": "大阪府大阪市大正区三軒家東1-19-14リアライズ大正駅前ビル101",
+      "brand_name": "松屋"
+    },
+    {
+      "event_id": "32168b099346116b2edabb9711267936ab3158b7",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000784",
+      "name": "松屋 桜台店",
+      "address": "東京都練馬区桜台1-4-5",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "東京都練馬区桜台1-4-67",
+          "after": "東京都練馬区桜台1-4-5"
+        }
+      ]
+    },
+    {
+      "event_id": "2df58dfd735b05b8f785e5578a6dd3d0af95a1cc",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000772",
+      "name": "松屋 川口駅前店",
+      "address": "埼玉県川口市川口1-1-1 CuPo･La専門店A105",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 川口駅前店 ※10月19日15時より一時閉店、10月27日15時オープン",
+          "after": "松屋 川口駅前店"
+        }
+      ]
+    },
+    {
+      "event_id": "2a76de9013e924c3bc9610d50f57e4ae7e3c2d79",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000938",
+      "name": "松屋 東戸塚西口店",
+      "address": "神奈川県横浜市戸塚区川上町90-1 アップル東戸塚ビル",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 東戸塚西口店 ※10月13日15時より一時閉店、10月23日15時オープン",
+          "after": "松屋 東戸塚西口店"
+        }
+      ]
+    },
+    {
+      "event_id": "231c64f04dfef31bb6fed0f6c06e8359a010a0c8",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000521",
+      "name": "松屋 板橋区役所前店 ※11月25日15時より一時閉店、12月16日15時オープン",
+      "address": "東京都板橋区板橋2-61-11 ホシカメビル1Ｆ",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 板橋区役所前店",
+          "after": "松屋 板橋区役所前店 ※11月25日15時より一時閉店、12月16日15時オープン"
+        }
+      ]
+    },
+    {
+      "event_id": "216ad63dd6135623452d795f31b490de905e2462",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002315",
+      "name": "松屋 山形馬見ケ崎店（松のや併設）",
+      "address": "山形県山形市馬見ヶ崎1丁目13-15",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "20287f8c0e81073a1d984bb127512ebad2a8d58d",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002312",
+      "name": "松屋 板橋四葉店（松のや併設）",
+      "address": "東京都板橋区四葉1-31-11",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "11e2517be273059f71b333ae7c7d58412312f5f3",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000079",
+      "name": "松屋 大宮東口店",
+      "address": "埼玉県さいたま市大宮区宮町1-5",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 大宮東口店 ※10月19日15時より一時閉店、10月23日15時オープン",
+          "after": "松屋 大宮東口店"
+        }
+      ]
+    },
+    {
+      "event_id": "10549d2d6b7d040e79ba7bcb8b3bed7227f2b429",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002221",
+      "name": "松屋 小松日の出町店（松のや併設）",
+      "address": "石川県小松市日の出町4-95-1",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 36.394598,
+          "after": 36.393783
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 136.458864,
+          "after": 136.45838
+        }
+      ]
+    },
+    {
+      "event_id": "0de5b382938ba30d970f40e3520328c17a0e7950",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002631",
+      "name": "松屋 住之江新北島店（松のや併設）",
+      "address": "大阪府大阪市住之江区新北島4-1-2",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "0bd31b94c6ca9faf49438283a64eac1eb6db3deb",
+      "at": "2026-12-03T08:37:13+09:00",
+      "run_date": "2026-12-03",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000139",
+      "name": "松屋 千葉店",
+      "address": "千葉県千葉市中央区富士見2-5-16",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 千葉店 ※10月26日15時より一時閉店、11月2日15時オープン",
+          "after": "松屋 千葉店"
+        }
+      ]
+    },
     {
       "event_id": "f962cfdbbf0c363439a1baa30f417bcc31d197a2",
       "at": "2026-12-02T12:36:29+09:00",
