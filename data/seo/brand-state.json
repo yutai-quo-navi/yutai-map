@@ -3279,11 +3279,11 @@
       ]
     },
     "yamaokaya": {
-      "revision": 202,
+      "revision": 204,
       "brands": [
         {
           "brand_name": "ラーメン山岡家",
-          "store_count": 192
+          "store_count": 194
         },
         {
           "brand_name": "味噌ラーメン山岡家",
@@ -3296,7 +3296,7 @@
       ]
     },
     "chikaranomoto": {
-      "revision": 156,
+      "revision": 160,
       "brands": [
         {
           "brand_name": "IPPUDO RAMEN EXPRESS",
@@ -4983,11 +4983,11 @@
       ]
     },
     "rockfield": {
-      "revision": 135,
+      "revision": 138,
       "brands": [
         {
           "brand_name": "RF1",
-          "store_count": 135
+          "store_count": 136
         }
       ]
     }

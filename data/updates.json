@@ -1,8 +1,113 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T14:32:00+09:00",
-  "event_count": 482,
+  "generated_at": "2026-12-04T15:23:00+09:00",
+  "event_count": 489,
   "events": [
+    {
+      "event_id": "fd37026c513ae1a235189fddb7601b397c1ee968",
+      "at": "2026-12-04T15:23:00+09:00",
+      "run_date": "2026-12-04",
+      "kind": "removed",
+      "issuer_id": "chikaranomoto",
+      "issuer_code": "3561",
+      "issuer_name": "力の源ホールディングス",
+      "store_id": "official:chikaranomoto:1124",
+      "name": "一風堂 高田馬場店",
+      "address": "東京都新宿区高田馬場2丁目8-2コレタス高田馬場 1F",
+      "brand_name": "一風堂"
+    },
+    {
+      "event_id": "c812a9343656fbe95c758c2002e233ebf8b6205a",
+      "at": "2026-12-04T15:23:00+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "chikaranomoto",
+      "issuer_code": "3561",
+      "issuer_name": "力の源ホールディングス",
+      "store_id": "official:chikaranomoto:1180",
+      "name": "一風堂 二子玉川ライズS.C.店",
+      "address": "東京都世田谷区玉川１丁目１４−１二子玉川ライズＳ.Ｃ.テラスマーケット1F",
+      "brand_name": "一風堂"
+    },
+    {
+      "event_id": "8684850e33adda161178cbd583eb5521215b61b8",
+      "at": "2026-12-04T15:23:00+09:00",
+      "run_date": "2026-12-04",
+      "kind": "removed",
+      "issuer_id": "chikaranomoto",
+      "issuer_code": "3561",
+      "issuer_name": "力の源ホールディングス",
+      "store_id": "official:chikaranomoto:1084",
+      "name": "一風堂 二子玉川ライズS.C.店",
+      "address": "東京都世田谷区玉川１丁目１４−１二子玉川ライズＳ.Ｃ.テラスマーケット1F",
+      "brand_name": "一風堂"
+    },
+    {
+      "event_id": "51c53c50cb48b0b0874614d212a4e1c1056f8466",
+      "at": "2026-12-04T15:23:00+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "chikaranomoto",
+      "issuer_code": "3561",
+      "issuer_name": "力の源ホールディングス",
+      "store_id": "official:chikaranomoto:1181",
+      "name": "一風堂 高田馬場店",
+      "address": "東京都新宿区高田馬場2丁目8-2コレタス高田馬場 1F",
+      "brand_name": "一風堂"
+    },
+    {
+      "event_id": "ea5d0b902db5940bf63146f53dcad03639ad5a55",
+      "at": "2026-12-04T15:21:44+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "yamaokaya",
+      "issuer_code": "3399",
+      "issuer_name": "丸千代山岡家",
+      "store_id": "official:yamaokaya:1368",
+      "name": "ラーメン山岡家 新宮店",
+      "address": "福岡県糟屋郡新宮町原上1388-1",
+      "brand_name": "ラーメン山岡家"
+    },
+    {
+      "event_id": "e0d18f13d033ac86820ca0b6f11a5c16deff2714",
+      "at": "2026-12-04T15:21:44+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "yamaokaya",
+      "issuer_code": "3399",
+      "issuer_name": "丸千代山岡家",
+      "store_id": "official:yamaokaya:1367",
+      "name": "ラーメン山岡家 大和郡山店",
+      "address": "奈良県大和郡山市大江町171番地1",
+      "brand_name": "ラーメン山岡家",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.634594,
+          "after": 34.63499
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 135.802811,
+          "after": 135.803101
+        }
+      ]
+    },
+    {
+      "event_id": "8f584a9040d42c790c48e15533ebca670f33a131",
+      "at": "2026-12-04T15:21:44+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "yamaokaya",
+      "issuer_code": "3399",
+      "issuer_name": "丸千代山岡家",
+      "store_id": "official:yamaokaya:1369",
+      "name": "ラーメン山岡家 福山南蔵王店",
+      "address": "広島県福山市南蔵王町5丁目8-14",
+      "brand_name": "ラーメン山岡家"
+    },
     {
       "event_id": "f7101edb69143c791f11dbcd028ffd58e757e4de",
       "at": "2026-12-03T14:32:00+09:00",
