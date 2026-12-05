@@ -4990,6 +4990,103 @@
           "store_count": 136
         }
       ]
+    },
+    "ystable": {
+      "revision": 54,
+      "brands": [
+        {
+          "brand_name": "A destra Salvatore",
+          "store_count": 1
+        },
+        {
+          "brand_name": "OSTERIA SALVATORE",
+          "store_count": 2
+        },
+        {
+          "brand_name": "PIZZA & PASTA SALVATORE",
+          "store_count": 1
+        },
+        {
+          "brand_name": "PIZZA SALVATORE CUOMO",
+          "store_count": 10
+        },
+        {
+          "brand_name": "PIZZERIA MANCINI",
+          "store_count": 1
+        },
+        {
+          "brand_name": "Paul Bassett",
+          "store_count": 2
+        },
+        {
+          "brand_name": "SALVATORE CUOMO & BAR・GRILL",
+          "store_count": 9
+        },
+        {
+          "brand_name": "SALVATORE CUOMO Cafe",
+          "store_count": 2
+        },
+        {
+          "brand_name": "Salvatore Cuomo",
+          "store_count": 1
+        },
+        {
+          "brand_name": "Salvatore Cuomo 市場",
+          "store_count": 1
+        },
+        {
+          "brand_name": "Tavernetta Salvatore",
+          "store_count": 3
+        },
+        {
+          "brand_name": "The Kitchen Salvatore Cuomo",
+          "store_count": 4
+        },
+        {
+          "brand_name": "The TRATTORIA SALVATORE CAFE",
+          "store_count": 1
+        },
+        {
+          "brand_name": "XEX",
+          "store_count": 5
+        },
+        {
+          "brand_name": "ぎおん 刀",
+          "store_count": 1
+        },
+        {
+          "brand_name": "こけこっこ",
+          "store_count": 1
+        },
+        {
+          "brand_name": "てんぷら山の上",
+          "store_count": 2
+        },
+        {
+          "brand_name": "とんかつ & 焼鳥 An",
+          "store_count": 2
+        },
+        {
+          "brand_name": "とんかつ & 蕎麦 An",
+          "store_count": 1
+        },
+        {
+          "brand_name": "レストラン ヒルトップ",
+          "store_count": 1
+        },
+        {
+          "brand_name": "伊太利亜市場 BAR",
+          "store_count": 1
+        },
+        {
+          "brand_name": "毛利 Salvatore Cuomo",
+          "store_count": 1
+        },
+        {
+          "brand_name": "肉と牡蠣 市場",
+          "store_count": 1
+        }
+      ]
     }
   }
 }
