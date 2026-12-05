@@ -1,8 +1,213 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T15:23:00+09:00",
-  "event_count": 489,
+  "generated_at": "2026-12-04T23:58:07+09:00",
+  "event_count": 500,
   "events": [
+    {
+      "event_id": "de3b18707532a29dff787117d8c91a57460fc729",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:615",
+      "name": "ジョイフル Joyfull kitchen モラージュ柏店＜2026年12月1日オープン！＞",
+      "address": "千葉県柏市大山台2丁目3番地",
+      "brand_name": "ジョイフル"
+    },
+    {
+      "event_id": "c2a91417b49bb4247daf8bf23ac45c975d0db875",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:612",
+      "name": "ジョイフル JOYFULL EXPRESS イオンモール高岡店",
+      "address": "富山県高岡市下伏間江383 イオンモール高岡 フードコート内",
+      "brand_name": "ジョイフル",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ジョイフルEXPRESS イオンモール高岡店",
+          "after": "ジョイフル JOYFULL EXPRESS イオンモール高岡店"
+        }
+      ]
+    },
+    {
+      "event_id": "b14585aa2a832e3e467ba4058cffc6b984ffc57b",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:614",
+      "name": "ジョイフル JOYFULL EXPRESS ゆめタウン久留米店",
+      "address": "福岡県久留米市新合川1丁目2-1　ゆめタウン久留米2Fフードコート内",
+      "brand_name": "ジョイフル"
+    },
+    {
+      "event_id": "9c170696f12ce60c7ee4af91fd1400e572c36359",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:357",
+      "name": "ジョイフル JOYFULL EXPRESS アミュプラザおおいた店",
+      "address": "大分県大分市要町1-14　アミュプラザおおいた　3階",
+      "brand_name": "ジョイフル",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ジョイフルEXPRESS アミュプラザおおいた店",
+          "after": "ジョイフル JOYFULL EXPRESS アミュプラザおおいた店"
+        }
+      ]
+    },
+    {
+      "event_id": "97ffed78a2962c39b635f7b93a566480c1595e02",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:611",
+      "name": "ジョイフル Joyfull kitchen イオンモール綾川店",
+      "address": "香川県綾歌郡綾川町萱原822-1イオンモール綾川1階",
+      "brand_name": "ジョイフル",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ジョイフルkitchen イオンモール綾川店",
+          "after": "ジョイフル Joyfull kitchen イオンモール綾川店"
+        }
+      ]
+    },
+    {
+      "event_id": "7c3f4ae2884fdaac15f056bb9b6d3419d13aacfd",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:609",
+      "name": "ジョイフル Joyfull kitchen イオンモール和歌山店",
+      "address": "和歌山県和歌山市ふじと台23番地　イオンモール和歌山 1Fレストランストリート内",
+      "brand_name": "ジョイフル",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ジョイフルkitchen イオンモール和歌山店",
+          "after": "ジョイフル Joyfull kitchen イオンモール和歌山店"
+        }
+      ]
+    },
+    {
+      "event_id": "73b2c79abf6f7ee3ead42dce1f9e2f43ca8891ad",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:608",
+      "name": "ジョイフル JOYFULL EXPRESS イオンモール神戸南店",
+      "address": "兵庫県神戸市兵庫区中之島2丁目1番1号　イオンモール神戸南 3Fフードフォレスト内",
+      "brand_name": "ジョイフル",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ジョイフルEXPRESS イオンモール神戸南店",
+          "after": "ジョイフル JOYFULL EXPRESS イオンモール神戸南店"
+        }
+      ]
+    },
+    {
+      "event_id": "5073abd4c34e94dfd28573a82ed325d1022b8392",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:616",
+      "name": "ジョイフル Joyfull kitchen ゆめシティ店＜2026年12月15日オープン！＞",
+      "address": "山口県下関市伊倉新町三丁目1番1号（ゆめシティ1階）",
+      "brand_name": "ジョイフル"
+    },
+    {
+      "event_id": "35eff188ad421f607e797405a5e08d60b31eeb0e",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:385",
+      "name": "ジョイフル 喜友名店",
+      "address": "沖縄県宜野湾市喜友名1丁目2番20号",
+      "brand_name": "ジョイフル",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 26.27516459580792,
+          "after": 26.28332661869815
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 127.72951859615848,
+          "after": 127.76490457411875
+        }
+      ]
+    },
+    {
+      "event_id": "07afec4847d24606f4a77df30d4124e607c2af19",
+      "at": "2026-12-04T23:58:07+09:00",
+      "run_date": "2026-12-04",
+      "kind": "changed",
+      "issuer_id": "joyfull",
+      "issuer_code": "9942",
+      "issuer_name": "ジョイフル",
+      "store_id": "official:joyfull:610",
+      "name": "ジョイフル JOYFULL EXPRESS イオンモール高知店",
+      "address": "高知県高知市秦南町1丁目4-8（イオンモール高知 東館3階 FoodForest内）",
+      "brand_name": "ジョイフル",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ジョイフルEXPRESS イオンモール高知店",
+          "after": "ジョイフル JOYFULL EXPRESS イオンモール高知店"
+        }
+      ]
+    },
+    {
+      "event_id": "c3125d1d8d56a14449362b73aef9bc788baa8455",
+      "at": "2026-12-04T23:55:55+09:00",
+      "run_date": "2026-12-04",
+      "kind": "added",
+      "issuer_id": "ohsho",
+      "issuer_code": "9936",
+      "issuer_name": "王将フードサービス",
+      "store_id": "official:ohsho:2213",
+      "name": "餃子の王将 長津田駅前店",
+      "address": "神奈川県横浜市緑区長津田5丁目4-4",
+      "brand_name": "餃子の王将"
+    },
     {
       "event_id": "fd37026c513ae1a235189fddb7601b397c1ee968",
       "at": "2026-12-04T15:23:00+09:00",

@@ -3317,7 +3317,7 @@
       ]
     },
     "ohsho": {
-      "revision": 728,
+      "revision": 729,
       "brands": [
         {
           "brand_name": "GYOZA OHSHO",
@@ -3325,16 +3325,16 @@
         },
         {
           "brand_name": "餃子の王将",
-          "store_count": 724
+          "store_count": 725
         }
       ]
     },
     "joyfull": {
-      "revision": 609,
+      "revision": 612,
       "brands": [
         {
           "brand_name": "ジョイフル",
-          "store_count": 609
+          "store_count": 612
         }
       ]
     },
