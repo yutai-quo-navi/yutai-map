@@ -4,6 +4,7 @@
 // The representative logo does not imply that every store in that brand accepts benefits.
 
 const dining = {
+  ystable: {name:"PIZZA SALVATORE CUOMO",sub:"ワイズテーブル",color:"#262626",symbol:"店",asset:"./assets/logo-ystable.png"},
   rockfield: {name:'RF1',sub:'ロック・フィールド',color:'#00833e',symbol:'店',asset:'./assets/logo-rockfield.svg'},
   hamayuu: {name:'浜木綿',sub:'浜木綿',color:'#171717',symbol:'店',asset:'./assets/logo-hamayuu.svg'},
   kannanmaru: {name:'庄や',sub:'かんなん丸',color:'#a82025',symbol:'店',asset:'./assets/logo-daisyo.webp'},

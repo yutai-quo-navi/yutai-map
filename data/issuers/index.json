@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-10-27",
+  "updated": "2026-12-06",
   "issuers": [
     {
       "id": "skylark",
@@ -463,6 +463,13 @@
       "name": "ロック・フィールド",
       "status": "public",
       "config": "./data/issuers/rockfield/config.json"
+    },
+    {
+      "id": "ystable",
+      "code": "2798",
+      "name": "ワイズテーブルコーポレーション",
+      "status": "public",
+      "config": "./data/issuers/ystable/config.json"
     }
   ]
 }
