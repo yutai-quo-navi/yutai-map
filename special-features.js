@@ -128,6 +128,10 @@ export async function initSpecialFeatures({root, getOrigin, getCenterLabel, crea
       if (summary) summary.innerHTML = numberHTML(section+':selected',selectedFeatures.size)+'件 選択中';
     }
     const buttons = root.querySelector('.feature-buttons');
+    // Remove expired/unavailable cards first so surviving mounted cards never move.
+    for (const [id,item] of existingItems) {
+      if (!available.has(id)) { item.remove(); existingItems.delete(id); }
+    }
     for (const [index,feature] of displayed.entries()) {
       const existing = existingItems.get(feature.id);
       if (existing) {

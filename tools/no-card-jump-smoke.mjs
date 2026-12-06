@@ -8,8 +8,12 @@ const root = resolve(import.meta.dirname,'..');
 const publicIssuers = JSON.parse(await readFile(resolve(root,'data/issuers/index.json'),'utf8')).issuers.filter(issuer => issuer.status === 'public');
 const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json',
   '.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.gif':'image/gif'};
+const testNow = new Date();
+const today = new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Tokyo'}).format(testNow);
 const sourceFeatures = JSON.parse(await readFile(resolve(root,'data/features/index.json'),'utf8')).features
   .filter(feature => feature.section === 'hotel');
+const activeFeatures = sourceFeatures.filter(f => f.status === 'public' && (f.availability === 'continuous' || (f.validFrom <= today && today <= f.validThrough)) || f.status === 'ended' && f.validThrough < today);
+const activeIds = new Set(activeFeatures.map(f=>f.id));
 const server=createServer(async(req,res)=>{
   const pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
   const path=resolve(root,'.'+(pathname==='/'?'/index.html':pathname));
@@ -24,6 +28,7 @@ try{
   browser=await chromium.launch({headless:true,...(process.env.UI_CHROMIUM_EXECUTABLE ? {executablePath:process.env.UI_CHROMIUM_EXECUTABLE} : {})});
   const context=await browser.newContext({viewport:{width:390,height:844},locale:'ja-JP',timezoneId:'Asia/Tokyo',reducedMotion:'reduce',...(process.env.UI_CHROMIUM_EXECUTABLE ? {bypassCSP:true} : {})});
   const page=await context.newPage();
+  await page.clock.setFixedTime(testNow);
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
   await page.route('**/*',async route=>{
@@ -56,21 +61,28 @@ try{
     const initial={dining:list('#companyChips [data-issuer]','issuer'),
       hotel:list('#hotelFeatures [data-feature]','feature')};
     const counts={dining:0,hotel:0};
+    const hotelRemoved=[]; const hotelAdded=[];
     const observer=(selector,name)=>new MutationObserver(records=>{
       for(const record of records){
         counts[name]+=record.addedNodes.length+record.removedNodes.length;
+        if(name==='hotel'){
+          for(const node of record.removedNodes) hotelRemoved.push(node.querySelector?.('[data-feature]')?.dataset.feature ?? null);
+          for(const node of record.addedNodes) hotelAdded.push(node.querySelector?.('[data-feature]')?.dataset.feature ?? null);
+        }
       }
     }).observe(document.querySelector(selector),{childList:true});
     observer('#companyChips','dining');
     observer('#hotelFeatures .feature-buttons','hotel');
-    window.__cardOrderMotion={initial,counts};
+    window.__cardOrderMotion={initial,counts,hotelRemoved,hotelAdded};
     return initial;
   });
   assert.equal(baseline.dining.length,publicIssuers.length);
-  assert.equal(baseline.hotel.length,sourceFeatures.length);
+  assert.ok(activeFeatures.every(f=>baseline.hotel.includes(f.id)),'every eligible hotel has a first-paint card');
+  assert.ok(baseline.hotel.every(id=>sourceFeatures.some(f=>f.id===id)),'unexpected initial hotel card');
+  const expiredStatic=baseline.hotel.filter(id=>!activeIds.has(id));
   await page.waitForFunction(()=>document.body.dataset.appReady==='true',undefined,{timeout:25000});
   await page.waitForFunction(expected=>[...document.querySelectorAll('#hotelFeatures [data-feature] .benefit-choice-count')]
-    .filter(x=>x.textContent.includes('件')).length===expected,sourceFeatures.length,{timeout:25000});
+    .filter(x=>x.textContent.includes('件')).length===expected,activeFeatures.length,{timeout:25000});
   await page.waitForTimeout(250);
   const after=await page.evaluate(()=>{
     const s=window.__cardOrderMotion;
@@ -81,8 +93,10 @@ try{
     },logoNodes:[...document.querySelectorAll('#companyChips .representative-mark-image')].length};
   });
   assert.deepEqual(after.current.dining,baseline.dining,'dining cards must never change order after 2 remote data loads');
-  assert.deepEqual(after.current.hotel,baseline.hotel,'hotel cards must never change order after the store counts load');
-  assert.deepEqual(after.counts,{dining:0,hotel:0},'a hydrated logo card must never be moved or remounted');
+  assert.deepEqual(after.current.hotel,baseline.hotel.filter(id=>activeIds.has(id)),'eligible hotel cards must never change order after store counts load');
+  assert.deepEqual(after.hotelRemoved.sort(),expiredStatic.sort(),'only expired/unavailable static cards may be removed');
+  assert.deepEqual(after.hotelAdded,[],'eligible hotel cards must never be moved or remounted');
+  assert.deepEqual(after.counts,{dining:0,hotel:expiredStatic.length},'no other hydrated logo card may be moved or remounted');
   assert.ok(!errors.length,'no runtime exceptions: '+JSON.stringify(errors));
   console.log(JSON.stringify({event:'no_logo_jump',result:'success',dining_cards:after.logoNodes,
     hotel_cards:after.current.hotel.length,card_move_mutations:after.counts}));
