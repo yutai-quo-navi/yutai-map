@@ -2426,6 +2426,30 @@
       "expiry_year": 2026
     },
     {
+      "id": "9936-2026-12-1",
+      "code": "9936",
+      "company_name": "王将フードサービス",
+      "benefit_name": "株主優待券（紙券）",
+      "issue": "2026年3月末権利分（6月発送の紙券）",
+      "expiry_date": "2026-12-30",
+      "research_month": "2026-12",
+      "expiry_type": "利用期限",
+      "category": "dining",
+      "brands": [
+        "餃子の王将"
+      ],
+      "source_url": "https://www2.jpx.co.jp/disc/99360/140120260611567955.pdf#page=3",
+      "secondary_source_url": "",
+      "checked_on": "2026-12-07",
+      "status": "confirmed",
+      "notes": "2026年12月発送の電子チケットは別発行回。",
+      "issuer_id": "",
+      "search_brand": "",
+      "emoji": "🍽️",
+      "verification_method": "official",
+      "expiry_year": 2026
+    },
+    {
       "id": "2752-2026-12-1",
       "code": "2752",
       "company_name": "フジオフードグループ本社",
@@ -2778,30 +2802,6 @@
       "issuer_id": "",
       "search_brand": "",
       "emoji": "",
-      "verification_method": "user",
-      "expiry_year": 2026
-    },
-    {
-      "id": "9936-2026-12-1",
-      "code": "9936",
-      "company_name": "王将フードサービス",
-      "benefit_name": "株主優待券",
-      "issue": "",
-      "expiry_date": "2026-12-31",
-      "research_month": "2026-12",
-      "expiry_type": "利用期限",
-      "category": "dining",
-      "brands": [
-        "餃子の王将"
-      ],
-      "source_url": "",
-      "secondary_source_url": "",
-      "checked_on": "2026-10-12",
-      "status": "confirmed",
-      "notes": "期限月まで確認済み。日付は未登録。",
-      "issuer_id": "",
-      "search_brand": "",
-      "emoji": "🍽️",
       "verification_method": "user",
       "expiry_year": 2026
     },
