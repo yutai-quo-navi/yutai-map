@@ -1,8 +1,191 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T23:58:07+09:00",
-  "event_count": 500,
+  "generated_at": "2026-12-08T00:37:11+09:00",
+  "event_count": 511,
   "events": [
+    {
+      "event_id": "ed5bfb4fa9eb6888311ba5cb6376a21229210c3b",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:5546",
+      "name": "オリーブの丘 野田つつみ野店",
+      "address": "千葉県野田市つつみ野1-2-4",
+      "brand_name": "オリーブの丘",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "04-7138-5428",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "event_id": "be958d6800861582bf8365f3fcbe7dd6f717f5a9",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "removed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:3375",
+      "name": "ビッグボーイ 練馬高野台店",
+      "address": "東京都練馬区高野台2-5-15 B棟2F",
+      "brand_name": "ビッグボーイ"
+    },
+    {
+      "event_id": "bc903b782544c885018eb6829125b3e024e12600",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:5289",
+      "name": "オリーブの丘 北本二ツ家店",
+      "address": "埼玉県北本市二ツ家4-84",
+      "brand_name": "オリーブの丘",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "",
+          "after": "043-312-9738"
+        }
+      ]
+    },
+    {
+      "event_id": "b7dbdc73c2b39fb02985b84fb7b099b099824d3e",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6644",
+      "name": "はま寿司 稚内店",
+      "address": "北海道稚内市大黒2-6-15",
+      "brand_name": "はま寿司",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "0120-312-880",
+          "after": "0570-080-643"
+        }
+      ]
+    },
+    {
+      "event_id": "af87cbfc27734d0e9eb3b2f54290aff538ffcc27",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6646",
+      "name": "すき家 みどり大間々店",
+      "address": "群馬県みどり市大間々町大間々392-4",
+      "brand_name": "すき家"
+    },
+    {
+      "event_id": "595dc71cb0c4017b52110156ebcd3a86b6a37558",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6650",
+      "name": "はま寿司 姫路阿成店",
+      "address": "兵庫県姫路市飾磨区阿成植木977",
+      "brand_name": "はま寿司"
+    },
+    {
+      "event_id": "458af946ef5391189cea3aea8be5ef5c88b70252",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:5551",
+      "name": "オリーブの丘 つくば研究学園店",
+      "address": "茨城県つくば市研究学園7-20-1",
+      "brand_name": "オリーブの丘",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "",
+          "after": "029-879-8061"
+        }
+      ]
+    },
+    {
+      "event_id": "3e1bc46f4b91cb8486db7cb311d748fd4e3f4461",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6666",
+      "name": "オリーブの丘 町田小山ヶ丘店",
+      "address": "東京都町田市小山ヶ丘4-3-4",
+      "brand_name": "オリーブの丘"
+    },
+    {
+      "event_id": "345d25f3378033c778a26aca9b8cf0a0d9f55655",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6645",
+      "name": "はま寿司 広島大州店",
+      "address": "広島県広島市南区大州1-1-33",
+      "brand_name": "はま寿司",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "0120-312-880",
+          "after": "0570-200-137"
+        }
+      ]
+    },
+    {
+      "event_id": "037668ff104c83e6f9af8e7e5d7f8c5fbd4ec2d4",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6665",
+      "name": "オリーブの丘 甲府石和店",
+      "address": "山梨県甲府市川田町933-6",
+      "brand_name": "オリーブの丘"
+    },
+    {
+      "event_id": "010275b5a8901994931159d52e3c7394497a05dd",
+      "at": "2026-12-08T00:37:11+09:00",
+      "run_date": "2026-12-08",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6649",
+      "name": "はま寿司 札幌平岡店",
+      "address": "北海道札幌市清田区平岡8条1-1-7",
+      "brand_name": "はま寿司"
+    },
     {
       "event_id": "de3b18707532a29dff787117d8c91a57460fc729",
       "at": "2026-12-04T23:58:07+09:00",

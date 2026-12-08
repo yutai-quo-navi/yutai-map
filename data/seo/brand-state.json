@@ -1161,7 +1161,7 @@
       ]
     },
     "zensho": {
-      "revision": 31,
+      "revision": 37,
       "brands": [
         {
           "brand_name": "かつ庵",
@@ -1169,7 +1169,7 @@
         },
         {
           "brand_name": "すき家",
-          "store_count": 2009
+          "store_count": 2010
         },
         {
           "brand_name": "なか卯",
@@ -1177,7 +1177,7 @@
         },
         {
           "brand_name": "はま寿司",
-          "store_count": 693
+          "store_count": 695
         },
         {
           "brand_name": "エルトリート",
@@ -1185,7 +1185,7 @@
         },
         {
           "brand_name": "オリーブの丘",
-          "store_count": 70
+          "store_count": 72
         },
         {
           "brand_name": "ココス",
@@ -1201,7 +1201,7 @@
         },
         {
           "brand_name": "ビッグボーイ",
-          "store_count": 139
+          "store_count": 138
         },
         {
           "brand_name": "ヴィクトリアステーション",
