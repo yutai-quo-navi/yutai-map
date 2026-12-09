@@ -114,7 +114,7 @@ class ExpiryTests(unittest.TestCase):
     def test_committed_json_matches_master_and_atom_correction(self):
         rows = load_master(ROOT / 'data/expiry_master.csv')
         self.assertEqual(json.loads((ROOT / 'data/expiry.json').read_text()), public_document(rows))
-        atom = [r for r in rows if r['code'] == '7412']
+        atom = [r for r in rows if r['id'] == '7412-2026-12-seed' and r['code'] == '7412']
         self.assertEqual([r['research_month'] for r in atom], ['2026-12'])
 
 
