@@ -1,8 +1,107 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T00:37:11+09:00",
-  "event_count": 511,
+  "generated_at": "2026-12-15T06:04:42+09:00",
+  "event_count": 518,
   "events": [
+    {
+      "event_id": "f24dd166ecfd6471ac54e4c4b6dee63d16b7d6bf",
+      "at": "2026-12-15T06:04:42+09:00",
+      "run_date": "2026-12-15",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:657",
+      "name": "すき家 栃木駅北店",
+      "address": "栃木県栃木市境町10-1",
+      "brand_name": "すき家"
+    },
+    {
+      "event_id": "9e92692a6c96832b857fe9fbbec649359a11fb4c",
+      "at": "2026-12-15T06:04:42+09:00",
+      "run_date": "2026-12-15",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6653",
+      "name": "はま寿司 名寄店",
+      "address": "北海道名寄市字徳田110-14",
+      "brand_name": "はま寿司"
+    },
+    {
+      "event_id": "8be56674ecfaa229ab9c33fab6fa6dde34d8b82b",
+      "at": "2026-12-15T06:04:42+09:00",
+      "run_date": "2026-12-15",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6651",
+      "name": "はま寿司 八幡則松店",
+      "address": "福岡県北九州市八幡西区則松7-19-8",
+      "brand_name": "はま寿司"
+    },
+    {
+      "event_id": "79a60af1f4d8bfa1618093468ff73e5111458dc0",
+      "at": "2026-12-15T06:04:42+09:00",
+      "run_date": "2026-12-15",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6652",
+      "name": "はま寿司 足利堀込店",
+      "address": "栃木県足利市堀込町2586-3",
+      "brand_name": "はま寿司"
+    },
+    {
+      "event_id": "70af8b641615351ab2e332c513f777b54aa9c529",
+      "at": "2026-12-15T06:04:42+09:00",
+      "run_date": "2026-12-15",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6654",
+      "name": "はま寿司 郡山八山田店",
+      "address": "福島県郡山市八山田5-241",
+      "brand_name": "はま寿司"
+    },
+    {
+      "event_id": "59b86c35813415c34b769117da24c33bc9d2caea",
+      "at": "2026-12-15T06:04:42+09:00",
+      "run_date": "2026-12-15",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6642",
+      "name": "オリーブの丘 札幌平岡店",
+      "address": "北海道札幌市清田区平岡8条1-1-10",
+      "brand_name": "オリーブの丘",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "",
+          "after": "011-807-7731"
+        }
+      ]
+    },
+    {
+      "event_id": "2adc0cd71c2e96797cdfb678ed627f58976f7717",
+      "at": "2026-12-15T06:04:42+09:00",
+      "run_date": "2026-12-15",
+      "kind": "removed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:1305",
+      "name": "すき家 目白通り高野台店",
+      "address": "東京都練馬区高野台2-5-15",
+      "brand_name": "すき家"
+    },
     {
       "event_id": "ed5bfb4fa9eb6888311ba5cb6376a21229210c3b",
       "at": "2026-12-08T00:37:11+09:00",
