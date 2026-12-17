@@ -3605,7 +3605,7 @@
       ]
     },
     "gift": {
-      "revision": 322,
+      "revision": 324,
       "brands": [
         {
           "brand_name": "がっとん",
@@ -3613,7 +3613,7 @@
         },
         {
           "brand_name": "元祖油堂",
-          "store_count": 51
+          "store_count": 52
         },
         {
           "brand_name": "四天王",
@@ -3625,7 +3625,7 @@
         },
         {
           "brand_name": "豚山",
-          "store_count": 58
+          "store_count": 59
         },
         {
           "brand_name": "赤みそ家",
@@ -3727,11 +3727,11 @@
       ]
     },
     "eternal": {
-      "revision": 708,
+      "revision": 709,
       "brands": [
         {
           "brand_name": "鳥貴族",
-          "store_count": 704
+          "store_count": 705
         }
       ]
     },
@@ -3770,11 +3770,11 @@
       ]
     },
     "tenallied": {
-      "revision": 135,
+      "revision": 138,
       "brands": [
         {
           "brand_name": "てんぐ大ホール",
-          "store_count": 41
+          "store_count": 40
         },
         {
           "brand_name": "ジュークステーキ",
@@ -3782,7 +3782,7 @@
         },
         {
           "brand_name": "テング酒場",
-          "store_count": 15
+          "store_count": 14
         },
         {
           "brand_name": "ミートキッチンlog50",
@@ -3798,7 +3798,7 @@
         },
         {
           "brand_name": "湊や磯吉食堂",
-          "store_count": 30
+          "store_count": 29
         },
         {
           "brand_name": "神田屋",
