@@ -1,6 +1,6 @@
 {
   "source": "https://maps.zensho.co.jp/jp/shop.html",
-  "generated_at": "2026-12-15T06:04:42+09:00",
+  "generated_at": "2026-12-21T20:57:47+09:00",
   "eligible_filter": "shareholder_coupon",
   "brands": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "name": "すき家",
-      "eligible_store_count": 2010
+      "eligible_store_count": 2012
     },
     {
       "name": "なか卯",
@@ -25,7 +25,7 @@
     },
     {
       "name": "オリーブの丘",
-      "eligible_store_count": 72
+      "eligible_store_count": 73
     },
     {
       "name": "ココス",
@@ -37,7 +37,7 @@
     },
     {
       "name": "ゼッテリア",
-      "eligible_store_count": 271
+      "eligible_store_count": 272
     },
     {
       "name": "ビッグボーイ",
@@ -50,6 +50,22 @@
     {
       "name": "久兵衛屋",
       "eligible_store_count": 44
+    },
+    {
+      "name": "伝丸",
+      "eligible_store_count": 41
+    },
+    {
+      "name": "壱鵠堂",
+      "eligible_store_count": 1
+    },
+    {
+      "name": "天下一",
+      "eligible_store_count": 3
+    },
+    {
+      "name": "威風",
+      "eligible_store_count": 12
     },
     {
       "name": "熟成焼肉いちばん",
