@@ -1,8 +1,84 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T20:57:47+09:00",
-  "event_count": 580,
+  "generated_at": "2026-12-28T22:19:10+09:00",
+  "event_count": 584,
   "events": [
+    {
+      "event_id": "e15c309939874cbb3caabf2aac1b554e61cac347",
+      "at": "2026-12-28T22:19:10+09:00",
+      "run_date": "2026-12-28",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:1146",
+      "name": "すき家 鹿児島天文館店",
+      "address": "鹿児島県鹿児島市呉服町1-3 クインテッサホテル鹿児島天文館Relax&Sleep1F",
+      "brand_name": "すき家",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "鹿児島県鹿児島市呉服町1-3",
+          "after": "鹿児島県鹿児島市呉服町1-3 クインテッサホテル鹿児島天文館Relax&Sleep1F"
+        }
+      ]
+    },
+    {
+      "event_id": "8bf2a5d22da299deac5b2f07df167be2dce78049",
+      "at": "2026-12-28T22:19:10+09:00",
+      "run_date": "2026-12-28",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:5289",
+      "name": "オリーブの丘 北本二ツ家店",
+      "address": "埼玉県北本市二ツ家4-84",
+      "brand_name": "オリーブの丘",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "043-312-9738",
+          "after": "048-501-7711"
+        }
+      ]
+    },
+    {
+      "event_id": "44c54e33f1c211bfe3ca44712ba70e4248597ff0",
+      "at": "2026-12-28T22:19:10+09:00",
+      "run_date": "2026-12-28",
+      "kind": "changed",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:5546",
+      "name": "オリーブの丘 野田つつみ野店",
+      "address": "千葉県野田市つつみ野1-2-4",
+      "brand_name": "オリーブの丘",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "",
+          "after": "04-7138-5428"
+        }
+      ]
+    },
+    {
+      "event_id": "3356f64c3ec2878c7054ef85001da903f7f4be9a",
+      "at": "2026-12-28T22:19:10+09:00",
+      "run_date": "2026-12-28",
+      "kind": "added",
+      "issuer_id": "zensho",
+      "issuer_code": "7550",
+      "issuer_name": "ゼンショーホールディングス",
+      "store_id": "official:id:6662",
+      "name": "なか卯 京都大宮南山ノ前店",
+      "address": "京都府京都市北区大宮南山ノ前町1",
+      "brand_name": "なか卯"
+    },
     {
       "event_id": "fbb9e0e97cecadc95ca99f8232267a6bf4e3967d",
       "at": "2026-12-21T20:57:47+09:00",
