@@ -1,6 +1,6 @@
 {
   "source": "https://store-info.skylark.co.jp/",
-  "generated_at": "2026-12-02T07:18:35+09:00",
+  "generated_at": "2027-01-01T21:14:50+09:00",
   "brands": [
     {
       "code": "0101",
@@ -246,6 +246,20 @@
       "eligible": false,
       "page_key": "",
       "top_url": "https://www.sukesanudon.com/"
+    },
+    {
+      "code": "0601",
+      "name": "しんぱち食堂",
+      "eligible": false,
+      "page_key": "",
+      "top_url": "https://www.skylark.co.jp/link/co_sp.html"
+    },
+    {
+      "code": "0602",
+      "name": "和めし処",
+      "eligible": false,
+      "page_key": "",
+      "top_url": "https://store-info.skylark.co.jp/?m=0602"
     }
   ]
 }

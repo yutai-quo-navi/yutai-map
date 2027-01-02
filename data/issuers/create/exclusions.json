@@ -1,23 +1,38 @@
 {
   "source": "https://www.create-restaurants.co.jp/",
-  "generated_at": "2026-12-02T08:00:00+09:00",
+  "generated_at": "2027-01-01T22:06:10+09:00",
   "rule": "Official restaurant search shareholder flag is not available",
   "shareholder_value_counts": {
-    "": 184,
-    "available": 839,
+    "": 193,
+    "available": 838,
     "aveilable": 1,
     "not available": 22
   },
-  "excluded_count": 206,
+  "excluded_count": 215,
   "stores": [
     {
-      "store_id": "1598",
-      "name": "菜菜麻辣湯　イオンモール広島府中",
+      "store_id": "1596",
+      "name": "はしや エスパル仙台",
+      "reason": "eligibility_blank"
+    },
+    {
+      "store_id": "1604",
+      "name": "つけめんTETSU　新小岩店",
+      "reason": "eligibility_blank"
+    },
+    {
+      "store_id": "1601",
+      "name": "しゃぶ菜 イオンモール岡崎",
       "reason": "eligibility_blank"
     },
     {
       "store_id": "1595",
       "name": "きづなすし 上野店",
+      "reason": "eligibility_blank"
+    },
+    {
+      "store_id": "1598",
+      "name": "菜菜麻辣湯　イオンモール広島府中",
       "reason": "eligibility_blank"
     },
     {
@@ -31,13 +46,18 @@
       "reason": "eligibility_blank"
     },
     {
+      "store_id": "1545",
+      "name": "華蓮　博多店",
+      "reason": "eligibility_blank"
+    },
+    {
       "store_id": "1542",
       "name": "華蓮　大阪心斎橋店",
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1545",
-      "name": "華蓮　博多店",
+      "store_id": "1610",
+      "name": "チュスト スパニッシュバル＆ビノテカ",
       "reason": "eligibility_blank"
     },
     {
@@ -103,6 +123,11 @@
     {
       "store_id": "1501",
       "name": "しゃぶ菜　池袋サンシャインシティ",
+      "reason": "eligibility_blank"
+    },
+    {
+      "store_id": "1614",
+      "name": "アルファ津田カントリークラブ",
       "reason": "eligibility_blank"
     },
     {
@@ -581,6 +606,11 @@
       "reason": "not available"
     },
     {
+      "store_id": "1609",
+      "name": "バル・ポルティージョ・デ・エスパーニャ",
+      "reason": "eligibility_blank"
+    },
+    {
       "store_id": "108",
       "name": "みのるダイニング 札幌ステラプレイス",
       "reason": "not available"
@@ -636,13 +666,18 @@
       "reason": "eligibility_blank"
     },
     {
+      "store_id": "1571",
+      "name": "そばと丼 よしの",
+      "reason": "eligibility_blank"
+    },
+    {
       "store_id": "1572",
       "name": "武蔵野うどん みよし",
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1571",
-      "name": "そばと丼 よしの",
+      "store_id": "1608",
+      "name": "バル・ポルティージョ",
       "reason": "eligibility_blank"
     },
     {
@@ -661,8 +696,8 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "133",
-      "name": "豊田上郷SA",
+      "store_id": "1570",
+      "name": "グリル大那古や",
       "reason": "eligibility_blank"
     },
     {
@@ -681,14 +716,19 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1570",
-      "name": "グリル大那古や",
+      "store_id": "133",
+      "name": "豊田上郷SA",
       "reason": "eligibility_blank"
     },
     {
       "store_id": "101",
       "name": "みのるダイニング フェザン盛岡",
       "reason": "not available"
+    },
+    {
+      "store_id": "1607",
+      "name": "アロセリア・ラ・パンサ",
+      "reason": "eligibility_blank"
     },
     {
       "store_id": "1369",
@@ -706,13 +746,13 @@
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "1566",
-      "name": "長篠陣屋食堂",
+      "store_id": "131",
+      "name": "長篠設楽原PA(下り）",
       "reason": "eligibility_blank"
     },
     {
-      "store_id": "131",
-      "name": "長篠設楽原PA(下り）",
+      "store_id": "1566",
+      "name": "長篠陣屋食堂",
       "reason": "eligibility_blank"
     },
     {
@@ -751,6 +791,11 @@
       "reason": "eligibility_blank"
     },
     {
+      "store_id": "1606",
+      "name": "アロセリア・サル・イ・アモール",
+      "reason": "eligibility_blank"
+    },
+    {
       "store_id": "1591",
       "name": "しゃぶ菜　ルミネ池袋",
       "reason": "eligibility_blank"
@@ -776,6 +821,11 @@
       "reason": "eligibility_blank"
     },
     {
+      "store_id": "1565",
+      "name": "食堂あぶらや",
+      "reason": "eligibility_blank"
+    },
+    {
       "store_id": "1564",
       "name": "ながらうどん",
       "reason": "eligibility_blank"
@@ -783,11 +833,6 @@
     {
       "store_id": "1563",
       "name": "高山ラーメン 関亭",
-      "reason": "eligibility_blank"
-    },
-    {
-      "store_id": "1565",
-      "name": "食堂あぶらや",
       "reason": "eligibility_blank"
     },
     {

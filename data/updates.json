@@ -1,8 +1,1655 @@
 {
   "version": 1,
-  "generated_at": "2026-12-28T22:19:10+09:00",
-  "event_count": 584,
+  "generated_at": "2027-01-02T00:15:47+09:00",
+  "event_count": 679,
   "events": [
+    {
+      "event_id": "c26b3dfdcac8afde4e447a6b4573e0585116642c",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "removed",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:411",
+      "name": "かつや 船橋芝山店",
+      "address": "千葉県船橋市芝山1-36-5",
+      "brand_name": "かつや"
+    },
+    {
+      "event_id": "8d454a2721ff8afa62da5862a1100095e1e410d8",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:2531",
+      "name": "かつや 長崎大村店",
+      "address": "長崎県大村市協和町842",
+      "brand_name": "かつや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 32.917547,
+          "after": 32.917546
+        }
+      ]
+    },
+    {
+      "event_id": "71b871361d02f66a8d3187fe0dfd7cbaeb4b4cf2",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:1574",
+      "name": "からやま 千葉祐光店",
+      "address": "千葉県千葉市中央区祐光4-1-1",
+      "brand_name": "からやま",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 35.618967,
+          "after": 35.618964
+        }
+      ]
+    },
+    {
+      "event_id": "45ef224047e6c52256f71ae09eed9999af665911",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "removed",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:1533",
+      "name": "からやま 元住吉店（優待は持帰りのみ）",
+      "address": "神奈川県川崎市中原区木月1-33-1",
+      "brand_name": "からやま"
+    },
+    {
+      "event_id": "445192ac53e8ec5119c44540314da66403c040c4",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "added",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:1017",
+      "name": "かつや 船橋芝山店",
+      "address": "千葉県船橋市芝山1-36-5",
+      "brand_name": "かつや"
+    },
+    {
+      "event_id": "3ff663659e95c6e67cde93c47efdc9a5cc082b33",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:2059",
+      "name": "からやま 岐阜大垣店",
+      "address": "岐阜県大垣市安井町5丁目14-1",
+      "brand_name": "からやま",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 35.354753,
+          "after": 35.354751
+        }
+      ]
+    },
+    {
+      "event_id": "37637db4432c0824ea45df1f8e83a84bda4dce17",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "added",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:2532",
+      "name": "かつや 生野勝山通店",
+      "address": "大阪府大阪市生野区勝山北4丁目14-22",
+      "brand_name": "かつや"
+    },
+    {
+      "event_id": "1dcf35b8510f62127e2db7b002ff2a0f0da898de",
+      "at": "2027-01-02T00:15:47+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "arclands",
+      "issuer_code": "9842",
+      "issuer_name": "アークランズ",
+      "store_id": "official:code:478",
+      "name": "かつや 伊勢崎宮子町店",
+      "address": "群馬県伊勢崎市宮子町2919",
+      "brand_name": "かつや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 36.32848,
+          "after": 36.328477
+        }
+      ]
+    },
+    {
+      "event_id": "ad7f0601bcd7e6cb84df6e4816b61b4346425d40",
+      "at": "2027-01-02T00:10:50+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "srs",
+      "issuer_code": "8163",
+      "issuer_name": "SRSホールディングス",
+      "store_id": "official:id:3402",
+      "name": "家族亭 川西能勢口店",
+      "address": "兵庫県川西市小花1-1-10 ベルフローラかわにしイースト 2階",
+      "brand_name": "家族亭",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "兵庫県川西市小花1丁目1-10 ベルフローラかわにしイースト2階",
+          "after": "兵庫県川西市小花1-1-10 ベルフローラかわにしイースト 2階"
+        },
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.827521,
+          "after": 34.82755544883662
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 135.4144229,
+          "after": 135.4144291495614
+        }
+      ]
+    },
+    {
+      "event_id": "a3481d74a23a1e66fb2cf615f3246f51072547bb",
+      "at": "2027-01-02T00:10:50+09:00",
+      "run_date": "2027-01-02",
+      "kind": "removed",
+      "issuer_id": "srs",
+      "issuer_code": "8163",
+      "issuer_name": "SRSホールディングス",
+      "store_id": "official:id:3128",
+      "name": "天丼・天ぷら本舗 さん天 岸和田八阪店",
+      "address": "大阪府岸和田市八阪町1丁目11-18",
+      "brand_name": "さん天"
+    },
+    {
+      "event_id": "5caf420c9ec2f80e51fbd780c52e4d073ea32aa8",
+      "at": "2027-01-02T00:10:50+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "srs",
+      "issuer_code": "8163",
+      "issuer_name": "SRSホールディングス",
+      "store_id": "official:id:11939",
+      "name": "得得 富雄南店",
+      "address": "奈良県奈良市石木町630番地",
+      "brand_name": "得得",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "奈良県奈良市石木町630",
+          "after": "奈良県奈良市石木町630番地"
+        },
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.66286104700091,
+          "after": 34.6630045550818
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 135.76241599967284,
+          "after": 135.76250031534255
+        }
+      ]
+    },
+    {
+      "event_id": "58ff51a67d13632acd160c12a6fd6a45db66d384",
+      "at": "2027-01-02T00:10:50+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "srs",
+      "issuer_code": "8163",
+      "issuer_name": "SRSホールディングス",
+      "store_id": "official:id:23265",
+      "name": "玉子焼 お出汁 ひまわり アルプラザ宇治東店",
+      "address": "京都府宇治市莵道平町28-1 アル・プラザ宇治東店 1階",
+      "brand_name": "玉子焼・お出汁ひまわり",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "0774-31-2550",
+          "after": "0774-30-2509"
+        }
+      ]
+    },
+    {
+      "event_id": "55521a466f21bd821daa44e6269b0628b103664f",
+      "at": "2027-01-02T00:10:50+09:00",
+      "run_date": "2027-01-02",
+      "kind": "removed",
+      "issuer_id": "srs",
+      "issuer_code": "8163",
+      "issuer_name": "SRSホールディングス",
+      "store_id": "official:id:3127",
+      "name": "天丼・天ぷら本舗 さん天 長吉長原店",
+      "address": "大阪府大阪市平野区長吉長原2丁目14-11",
+      "brand_name": "さん天"
+    },
+    {
+      "event_id": "50d93b8a82b63ba08e29845c9325ab5ba1154e95",
+      "at": "2027-01-02T00:10:50+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "srs",
+      "issuer_code": "8163",
+      "issuer_name": "SRSホールディングス",
+      "store_id": "official:id:3470",
+      "name": "得得うどん 学園南店",
+      "address": "兵庫県神戸市垂水区小束台868-1038",
+      "brand_name": "得得",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.6720524,
+          "after": 34.672091641247846
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 135.053021,
+          "after": 135.05302096532344
+        }
+      ]
+    },
+    {
+      "event_id": "4eff626e6b126800a8e0715be9a0eb02e3a3fd77",
+      "at": "2027-01-02T00:10:50+09:00",
+      "run_date": "2027-01-02",
+      "kind": "changed",
+      "issuer_id": "srs",
+      "issuer_code": "8163",
+      "issuer_name": "SRSホールディングス",
+      "store_id": "official:id:4368",
+      "name": "うまい鮨勘 ゆとろぎ 前橋天川店",
+      "address": "群馬県前橋市天川町1－1",
+      "brand_name": "うまい鮨勘ゆとろぎ",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "群馬県前橋市天川町1-1",
+          "after": "群馬県前橋市天川町1－1"
+        },
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 36.375708848240194,
+          "after": 36.375840509701305
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 139.08734518967867,
+          "after": 139.08773370051648
+        }
+      ]
+    },
+    {
+      "event_id": "d89b02da1f98b12cb182941091e20a27792b736c",
+      "at": "2027-01-01T23:51:11+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "fujio",
+      "issuer_code": "2752",
+      "issuer_name": "フジオフードグループ本社",
+      "store_id": "official:id:4333",
+      "name": "ローズガーデン 名護店",
+      "address": "沖縄県名護市宮里2丁目2番森の棟 ローズガーデン名護",
+      "brand_name": "ローズガーデン"
+    },
+    {
+      "event_id": "631002c5915d59d614ab0f1c9d78083311723b70",
+      "at": "2027-01-01T23:51:11+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "fujio",
+      "issuer_code": "2752",
+      "issuer_name": "フジオフードグループ本社",
+      "store_id": "official:id:0769",
+      "name": "串家物語 川崎モアーズ店",
+      "address": "神奈川県川崎市川崎区駅前本町7 川崎岡田屋モアーズ 8F",
+      "brand_name": "串家物語"
+    },
+    {
+      "event_id": "f3af9f99bd390f174304a012e7392bbd2ab7cbf0",
+      "at": "2027-01-01T22:57:33+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "daiichikosho",
+      "issuer_code": "7458",
+      "issuer_name": "第一興商",
+      "store_id": "official:id:369",
+      "name": "全席個室 蒸しと酒 みちる札幌駅前店",
+      "address": "北海道札幌市中央区北4条西2丁目1-1 カメイビル2F",
+      "brand_name": "蒸しと酒 みちる",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "【10/27 OPEN】全席個室 蒸しと酒 みちる札幌駅前店",
+          "after": "全席個室 蒸しと酒 みちる札幌駅前店"
+        }
+      ]
+    },
+    {
+      "event_id": "f008b15a44504996a32cfdb10c3551f7996ad024",
+      "at": "2027-01-01T22:57:33+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "daiichikosho",
+      "issuer_code": "7458",
+      "issuer_name": "第一興商",
+      "store_id": "official:id:368",
+      "name": "すし酒場 七合目 日本橋八重洲店",
+      "address": "東京都中央区日本橋2-2-21 日本橋二丁目ビルB1F",
+      "brand_name": "七合目",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "【10/7 OPEN】すし酒場 七合目 日本橋八重洲店",
+          "after": "すし酒場 七合目 日本橋八重洲店"
+        }
+      ]
+    },
+    {
+      "event_id": "bec9e8ed41e77d4c7caa33dee2f03996e2fd7138",
+      "at": "2027-01-01T22:57:33+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "daiichikosho",
+      "issuer_code": "7458",
+      "issuer_name": "第一興商",
+      "store_id": "official:id:370",
+      "name": "ダーツ＆パーティー REGALO（レガロ）横須賀中央駅前店",
+      "address": "神奈川県横須賀市若松町1－14－8 HEIRAKU THE CORNER YOKOSUKA 5F",
+      "brand_name": "REGALO",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "【10/6 OPEN】ダーツ＆パーティー REGALO（レガロ）横須賀中央駅前店",
+          "after": "ダーツ＆パーティー REGALO（レガロ）横須賀中央駅前店"
+        }
+      ]
+    },
+    {
+      "event_id": "a7407f55e34f645e13b4697d41eb8433b77c3b3c",
+      "at": "2027-01-01T22:57:33+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "daiichikosho",
+      "issuer_code": "7458",
+      "issuer_name": "第一興商",
+      "store_id": "official:id:367",
+      "name": "ダーツ＆パーティー REGALO（レガロ）札幌すすきの駅前店",
+      "address": "北海道札幌市中央区南四条西5-5-4 GROOVE SUSUKINO BLD 5F",
+      "brand_name": "REGALO",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "【9/18 OPEN】ダーツ＆パーティー REGALO（レガロ）札幌すすきの駅前店",
+          "after": "ダーツ＆パーティー REGALO（レガロ）札幌すすきの駅前店"
+        }
+      ]
+    },
+    {
+      "event_id": "59134a42c699da7a45e13ce280b60a16b7186515",
+      "at": "2027-01-01T22:57:33+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "daiichikosho",
+      "issuer_code": "7458",
+      "issuer_name": "第一興商",
+      "store_id": "official:id:366",
+      "name": "八重洲ハイボールバー",
+      "address": "東京都中央区八重洲１丁目６−１ TOFROM YAESU TOWER 1F",
+      "brand_name": "ハイボールバー",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "【9/10 OPEN】八重洲ハイボールバー",
+          "after": "八重洲ハイボールバー"
+        }
+      ]
+    },
+    {
+      "event_id": "26f2bdc487555693f8e8600d22f9e34968f72fe6",
+      "at": "2027-01-01T22:57:33+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "daiichikosho",
+      "issuer_code": "7458",
+      "issuer_name": "第一興商",
+      "store_id": "official:id:365",
+      "name": "八重洲キッチン ‐YAESU KITCHEN‐",
+      "address": "東京都中央区八重洲1-6-1 TOFROM YAESU TOWER 1F",
+      "brand_name": "KITCHEN",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "【9/10 OPEN】八重洲キッチン ‐YAESU KITCHEN‐",
+          "after": "八重洲キッチン ‐YAESU KITCHEN‐"
+        }
+      ]
+    },
+    {
+      "event_id": "d24ffaf1e2b5f4f80e007a44a84aad63d11487aa",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002224",
+      "name": "松屋 8号長浜店（松のや併設）",
+      "address": "滋賀県長浜市小堀町402-1",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 35.383852,
+          "after": 35.383844
+        }
+      ]
+    },
+    {
+      "event_id": "99fd54ffe5174eb195dffe49497cdde46697871d",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000521",
+      "name": "松屋 板橋区役所前店",
+      "address": "東京都板橋区板橋2-61-11 ホシカメビル1Ｆ",
+      "brand_name": "松屋",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 板橋区役所前店 ※11月25日15時より一時閉店、12月16日15時オープン",
+          "after": "松屋 板橋区役所前店"
+        }
+      ]
+    },
+    {
+      "event_id": "8c533dea088be6a9d9167faa3c3627baf22834a7",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002600",
+      "name": "松屋 北広島店（松のや併設） ※12月24日10時オープン",
+      "address": "北海道北広島市美沢4丁目1番地3北広島美沢ショッピングセンター内",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "8a8515533f170759d5e2c21a3604a2abf7829951",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002619",
+      "name": "松屋 板宿南店",
+      "address": "兵庫県神戸市須磨区大田町3-1-1",
+      "brand_name": "松屋"
+    },
+    {
+      "event_id": "73e992df047e6fcb3b91a88dfeef12bb87488f0d",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000000272",
+      "name": "松屋 神田小川町店 ※12月18日15時閉店予定。ご愛顧ありがとうございました。",
+      "address": "東京都千代田区神田小川町2-1-15 1F・2F",
+      "brand_name": "松屋"
+    },
+    {
+      "event_id": "5e1c8993a4e41debec0a846104054fe9c0edb9cc",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002308",
+      "name": "松屋 岐阜柳津店（松のや併設）",
+      "address": "岐阜県岐阜市柳津町丸野4丁目8番",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "5d4b75b5ac898f7c0ca988933f7ca60ba3d3b409",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002260",
+      "name": "松屋 仙台一番町店（松のや併設）",
+      "address": "宮城県仙台市青葉区一番町3-10-17 慶和ビル1F",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 38.259127,
+          "after": 38.259126
+        }
+      ]
+    },
+    {
+      "event_id": "53ec1427662e6792438b9050f7ce81a98f3a2b18",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002626",
+      "name": "松屋 千葉花島町店（松のや併設）",
+      "address": "千葉県千葉市花見川区花島町481-3",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "538136c833a578d3f2444e7cf81de9c91954c1f2",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002525",
+      "name": "松のや 藤阪店",
+      "address": "大阪府枚方市津田北町1-33-10",
+      "brand_name": "松のや",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "大阪府枚方市津田北町1丁目3189番2",
+          "after": "大阪府枚方市津田北町1-33-10"
+        }
+      ]
+    },
+    {
+      "event_id": "43db02820f2257b1878a13bfd20f0ca3f4a74c71",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002214",
+      "name": "松屋 都島友渕町店（松のや併設）",
+      "address": "大阪府大阪市都島区友渕町2-1-15",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.709087,
+          "after": 34.709079
+        }
+      ]
+    },
+    {
+      "event_id": "3c6a40545d5c702953bdb23c094659458f04020e",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000001913",
+      "name": "松屋 新安城店（松のや併設）",
+      "address": "愛知県安城市住吉町荒曽根30-8",
+      "brand_name": "松屋・松のや",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "松屋 サテライト安城店（松のや併設）",
+          "after": "松屋 新安城店（松のや併設）"
+        }
+      ]
+    },
+    {
+      "event_id": "397fc8b73192af1fffc4c05b1f832507f37e49eb",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002298",
+      "name": "松屋 加須店（松のや併設）",
+      "address": "埼玉県加須市浜町3-24",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "059a38abae4ffa12a3a994c355c65bab8c0a68c0",
+      "at": "2027-01-01T22:15:59+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "matsuya",
+      "issuer_code": "9887",
+      "issuer_name": "松屋フーズホールディングス",
+      "store_id": "official:id:0000002606",
+      "name": "松屋 宇和島店（松のや併設）",
+      "address": "愛媛県宇和島市並松1-2-33",
+      "brand_name": "松屋・松のや"
+    },
+    {
+      "event_id": "fb58ab89bbf88f1141c008fdba92d2cdf440751c",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:110115",
+      "name": "丸亀製麺八尾久宝寺",
+      "address": "大阪府八尾市東久宝寺2-2-11",
+      "brand_name": "丸亀製麺",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "大阪府八尾市東久宝寺2-69",
+          "after": "大阪府八尾市東久宝寺2-2-11"
+        }
+      ]
+    },
+    {
+      "event_id": "ec6f9ac7aff63cfa87cb7fc4e3280119768f7dea",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:111505",
+      "name": "コナズ珈琲福島駅",
+      "address": "福島県福島市栄町１-１福島駅西口パワーシティピボット 1F",
+      "brand_name": "コナズ珈琲"
+    },
+    {
+      "event_id": "e7943166c8bcbeb4c9897e4a689dd57e84e0a215",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:111410",
+      "name": "丸亀製麺西神中央プレンティ",
+      "address": "兵庫県神戸市糀台5丁目2-3",
+      "brand_name": "丸亀製麺",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "兵庫県神戸市西区糀台5丁目2-3",
+          "after": "兵庫県神戸市糀台5丁目2-3"
+        },
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.7195975,
+          "after": 34.7210154
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 135.0195088,
+          "after": 135.0186912
+        }
+      ]
+    },
+    {
+      "event_id": "d4c20c9ebad360628c7e4664291169c804a851f0",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:113298",
+      "name": "丸亀製麺元住吉",
+      "address": "神奈川県川崎市木月２丁目２−３２伏見ビル1階",
+      "brand_name": "丸亀製麺"
+    },
+    {
+      "event_id": "c9f2bfc0026f2d2fe30bb55e57d5b88d4d775ff0",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:113254",
+      "name": "天ぷら定食まきの南草津",
+      "address": "滋賀県草津市野路町459-6",
+      "brand_name": "天ぷら定食まきの"
+    },
+    {
+      "event_id": "7ce9df58bdce7098bc7ee0c0e729d98a4ec44225",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:910076",
+      "name": "立呑み晩杯屋 神戸元町",
+      "address": "兵庫県神戸市元町通1丁目8-15MASANI ANAMONSUJIBLDG 1階",
+      "brand_name": "晩杯屋"
+    },
+    {
+      "event_id": "44545be964201436d3312598167d6c5ce631799a",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:113249",
+      "name": "丸亀製麺常陸大宮",
+      "address": "茨城県常陸大宮市石沢1842-3",
+      "brand_name": "丸亀製麺"
+    },
+    {
+      "event_id": "413f5b51602cbf0d4d40ddb7366d40c5177deae1",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:113282",
+      "name": "丸亀製麺ニッケパークタウン加古川",
+      "address": "兵庫県加古川市加古川町寺家町173-1ニッケパークタウン加古川 2階　フードコート",
+      "brand_name": "丸亀製麺"
+    },
+    {
+      "event_id": "290660256f7fba474c94ffb459a1f69d2caff04e",
+      "at": "2027-01-01T22:07:38+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "toridoll",
+      "issuer_code": "3397",
+      "issuer_name": "トリドールホールディングス",
+      "store_id": "official:id:111560",
+      "name": "丸亀製麺カインズ北茨城",
+      "address": "茨城県北茨城市関南町神岡下字南浜田 266－1",
+      "brand_name": "丸亀製麺",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "080-1496-2272",
+          "after": "0293-24-5106"
+        }
+      ]
+    },
+    {
+      "event_id": "a399f68726f20b23f69ed94cd93cdfb88176ddcd",
+      "at": "2027-01-01T22:06:10+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "create",
+      "issuer_code": "3387",
+      "issuer_name": "クリエイト・レストランツ・ホールディングス",
+      "store_id": "official:id:316",
+      "name": "磯丸水産　横浜鶴屋町店",
+      "address": "神奈川県横浜市神奈川区 鶴屋町2-15 横浜西口エフテム白十字ビル1F",
+      "brand_name": "磯丸水産"
+    },
+    {
+      "event_id": "81d1edbe5410a04266d6990c8d24c562d628db6b",
+      "at": "2027-01-01T22:06:10+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "create",
+      "issuer_code": "3387",
+      "issuer_name": "クリエイト・レストランツ・ホールディングス",
+      "store_id": "official:id:805",
+      "name": "デザート王国　イオンモール津南",
+      "address": "三重県津市 高茶屋小森町145番地 イオンモール津南3F",
+      "brand_name": "デザート王国",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.666919,
+          "after": 34.67067
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 136.4897805,
+          "after": 136.517975
+        }
+      ]
+    },
+    {
+      "event_id": "4f10e93c25c9f88ceb049abd529ea3427e3daae4",
+      "at": "2027-01-01T22:06:10+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "create",
+      "issuer_code": "3387",
+      "issuer_name": "クリエイト・レストランツ・ホールディングス",
+      "store_id": "official:id:1605",
+      "name": "Pizzeria TANTO TANTO　エスパル仙台",
+      "address": "宮城県仙台市 仙台市青葉区中央1-1-1 エスパル仙台店B1F",
+      "brand_name": "TANTO TANTO"
+    },
+    {
+      "event_id": "4c86a4676465d3e5d86fa849ce057b04f496350d",
+      "at": "2027-01-01T22:06:10+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "create",
+      "issuer_code": "3387",
+      "issuer_name": "クリエイト・レストランツ・ホールディングス",
+      "store_id": "official:id:391",
+      "name": "おもてなしとりよし　横浜西口店",
+      "address": "神奈川県横浜市西区 北幸1-1-13 コンフォート178 横浜駅前ビル7F",
+      "brand_name": "おもてなしとりよし"
+    },
+    {
+      "event_id": "231a4286733f5c306ec7614bfa1c08add87712bd",
+      "at": "2027-01-01T22:06:10+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "create",
+      "issuer_code": "3387",
+      "issuer_name": "クリエイト・レストランツ・ホールディングス",
+      "store_id": "official:id:808",
+      "name": "しゃぶ菜　イオンモール津南",
+      "address": "三重県津市 高茶屋小森町145 イオンモール津南2Ｆ",
+      "brand_name": "しゃぶ菜",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.666919,
+          "after": 34.670743
+        },
+        {
+          "key": "lng",
+          "label": "経度",
+          "before": 136.4897805,
+          "after": 136.518296
+        }
+      ]
+    },
+    {
+      "event_id": "fad4f01942984f39064c64e52bc63395d0fa801f",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012763",
+      "name": "吉野家 名岐岐南町店",
+      "address": "岐阜県羽島郡岐南町伏屋６丁目１７９",
+      "brand_name": "クッキング＆コンフォート"
+    },
+    {
+      "event_id": "de8d15724fc7b6e746e34ac85005f0b04f90a6dd",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000001213",
+      "name": "はなまるうどん 渋谷公園通り店",
+      "address": "東京都渋谷区宇田川町2-1 渋谷ホームズ B1F",
+      "brand_name": "はなまるうどん"
+    },
+    {
+      "event_id": "d9bad5dbf575aebbe0ea830067e4f3999734a7e5",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000000631",
+      "name": "吉野家 ５３号線国体町店",
+      "address": "岡山県岡山市北区南方５丁目１－２",
+      "brand_name": "吉野家"
+    },
+    {
+      "event_id": "bfad46252bf44f62a1f355d91ed9c7b25ed582a2",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000000435",
+      "name": "吉野家 名岐岐南町店",
+      "address": "岐阜県羽島郡岐南町伏屋６丁目１７９",
+      "brand_name": "吉野家"
+    },
+    {
+      "event_id": "b748fccb63697b51bbec73df8cad0445a6f766b5",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000001116",
+      "name": "吉野家 小田急大和駅前店",
+      "address": "神奈川県大和市中央１丁目１－２６",
+      "brand_name": "クッキング＆コンフォート",
+      "changed_fields": [
+        {
+          "key": "postal_code",
+          "label": "郵便番号",
+          "before": "2420016",
+          "after": "2420021"
+        }
+      ]
+    },
+    {
+      "event_id": "9026e2755520ab00a89254d9b3ca5f45e52b9a67",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012760",
+      "name": "吉野家 ２５０号線西明石店",
+      "address": "兵庫県明石市西明石西町１丁目１０－１２",
+      "brand_name": "クッキング＆コンフォート"
+    },
+    {
+      "event_id": "8e516988b9dca7bbaf945fea9b8f277560bb6e05",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000008184",
+      "name": "はなまるうどん イオンモール津田沼North店",
+      "address": "千葉県習志野市津田沼1-23-1 1Fフードコート",
+      "brand_name": "はなまるうどん",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "はなまるうどん イオンモール津田沼North店\t",
+          "after": "はなまるうどん イオンモール津田沼North店"
+        }
+      ]
+    },
+    {
+      "event_id": "77cc7cf3fe6500911192bc9c2df7dc29ed1cb732",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000000861",
+      "name": "吉野家 川口芝店",
+      "address": "埼玉県川口市芝３丁目１９－４",
+      "brand_name": "吉野家"
+    },
+    {
+      "event_id": "75538c2e27ad1bab6050388b64df0354ae7e764f",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000001388",
+      "name": "はなまるうどん 倉敷市役所東店",
+      "address": "岡山県倉敷市新田1310-11",
+      "brand_name": "はなまるうどん",
+      "changed_fields": [
+        {
+          "key": "lat",
+          "label": "緯度",
+          "before": 34.582883,
+          "after": 34.582872
+        }
+      ]
+    },
+    {
+      "event_id": "6a7d3e43ff3a4002e7efe70f6cc0af15dd89f718",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012687",
+      "name": "吉野家 博多デイトスアネックス店",
+      "address": "福岡県福岡市博多区博多駅中央街１－１ＪＲ九州筑紫口ビル１Ｆ",
+      "brand_name": "吉野家",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "0120-695-114",
+          "after": "096-321-7029"
+        }
+      ]
+    },
+    {
+      "event_id": "69280093b72fe77812fbb7b0f9e558cdd7d5b96c",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012742",
+      "name": "吉野家 菊川加茂店",
+      "address": "静岡県菊川市加茂６１９０",
+      "brand_name": "クッキング＆コンフォート",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "0120-695-114",
+          "after": "0537-29-8800"
+        }
+      ]
+    },
+    {
+      "event_id": "67a20d7cb93fc743f81033429dfd583c3daa725b",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012762",
+      "name": "吉野家 日暮里店",
+      "address": "東京都荒川区東日暮里５丁目５１－１３",
+      "brand_name": "クッキング＆コンフォート"
+    },
+    {
+      "event_id": "658235d6b52d8d304cddd7893eb7bb46cb3732f6",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000000384",
+      "name": "吉野家 尾頭橋店（休業中）",
+      "address": "愛知県名古屋市中川区尾頭橋１丁目８－９",
+      "brand_name": "吉野家"
+    },
+    {
+      "event_id": "5dd8ce5386cba6c9f01aa02f46a4942fc0b1526a",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012761",
+      "name": "吉野家 川口芝店",
+      "address": "埼玉県川口市芝３丁目１９－４",
+      "brand_name": "クッキング＆コンフォート"
+    },
+    {
+      "event_id": "42ab1e6cda9786ad48061d511fea81217abebf29",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000000633",
+      "name": "吉野家 １０２号線弘前高田店",
+      "address": "青森県弘前市高田５丁目２－４",
+      "brand_name": "吉野家"
+    },
+    {
+      "event_id": "1a481c6200d471bac9bfcff5aa18aa6318bcf312",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012764",
+      "name": "吉野家 １０２号線弘前高田店",
+      "address": "青森県弘前市高田５丁目２－４",
+      "brand_name": "クッキング＆コンフォート"
+    },
+    {
+      "event_id": "1051de2333e14f242ff205d390cb9363b16a4369",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000012765",
+      "name": "吉野家 ５３号線国体町店",
+      "address": "岡山県岡山市北区南方５丁目１－２",
+      "brand_name": "クッキング＆コンフォート"
+    },
+    {
+      "event_id": "0dcdd2328b475a291934954c5ff17132fe64ce32",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000000576",
+      "name": "吉野家 ２５０号線西明石店",
+      "address": "兵庫県明石市西明石西町１丁目１０－１２",
+      "brand_name": "吉野家"
+    },
+    {
+      "event_id": "0c4d8decbff12320f0c95f3e4aade648d7ec2988",
+      "at": "2027-01-01T21:41:35+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "yoshinoya",
+      "issuer_code": "9861",
+      "issuer_name": "吉野家ホールディングス",
+      "store_id": "official:id:0000001593",
+      "name": "うまげな ラゾーナ川崎店",
+      "address": "神奈川県川崎市幸区堀川町72-1 ラゾーナ川崎 フードコート",
+      "brand_name": "うまげな"
+    },
+    {
+      "event_id": "d4badf128898b96c0a266bad17c69146940b889a",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:3855",
+      "name": "ステーキガスト 小牧店",
+      "address": "愛知県小牧市川西１丁目１－８",
+      "brand_name": "ステーキガスト"
+    },
+    {
+      "event_id": "d0fc76bdb9b81d4ac2a7797648395cc37b7305da",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8924",
+      "name": "しゃぶ葉 イオン松江店",
+      "address": "島根県松江市東朝日町１５１",
+      "brand_name": "しゃぶ葉"
+    },
+    {
+      "event_id": "c62e7e69b84eee8e13d05a590d57cfc37c33c4da",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8910",
+      "name": "ガスト 新潟駅前店（から好し取扱店）",
+      "address": "新潟県新潟市中央区花園１丁目２番２号　　ガレッソ１階",
+      "brand_name": "ガスト",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ガスト 新潟駅前店",
+          "after": "ガスト 新潟駅前店（から好し取扱店）"
+        }
+      ]
+    },
+    {
+      "event_id": "c4f2a23bc92dc60e3a35f4dc5028f1834194654e",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8921",
+      "name": "バーミヤン ＢｉＶｉ仙台駅東口店",
+      "address": "宮城県仙台市宮城野区榴岡２丁目１－２５　　２Ｆ",
+      "brand_name": "バーミヤン"
+    },
+    {
+      "event_id": "86b64e9317b99169750f5799a7d67022ba1eaf03",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8927",
+      "name": "バーミヤン イオン一日橋店",
+      "address": "沖縄県島尻郡南風原町字兼城５２７番１",
+      "brand_name": "バーミヤン"
+    },
+    {
+      "event_id": "80af66995ef4e20bd415da7952ac751569e03fa6",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8928",
+      "name": "しゃぶ葉 イオン一日橋店",
+      "address": "沖縄県島尻郡南風原町字兼城５２７番１",
+      "brand_name": "しゃぶ葉"
+    },
+    {
+      "event_id": "6a4896ee3e61d8150f1d3117eedaaa6efed878f3",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8876",
+      "name": "しゃぶ葉 ＭＩＲＥＯ仙台六丁の目店",
+      "address": "宮城県仙台市若林区六丁の目東町１－５",
+      "brand_name": "しゃぶ葉",
+      "changed_fields": [
+        {
+          "key": "close_date",
+          "label": "閉店日",
+          "before": "2049.12.31",
+          "after": ""
+        },
+        {
+          "key": "open_date",
+          "label": "開店日",
+          "before": "2026.07.02",
+          "after": ""
+        }
+      ]
+    },
+    {
+      "event_id": "5265f8f0174315c8f95204c7707720427cfb6285",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8912",
+      "name": "ガスト イオンモール福岡店（から好し取扱店）",
+      "address": "福岡県糟屋郡粕屋町大字酒殿字老ノ木１９２－１",
+      "brand_name": "ガスト",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ガスト イオンモール福岡店",
+          "after": "ガスト イオンモール福岡店（から好し取扱店）"
+        }
+      ]
+    },
+    {
+      "event_id": "4b01d39808684b2d451096225438349522b2425b",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:5320",
+      "name": "フェスタガーデン イオンモール熊本店",
+      "address": "熊本県上益城郡嘉島町大字上島字長池２２３２　イオンモール　熊本内１Ｆ",
+      "brand_name": "フェスタガーデン"
+    },
+    {
+      "event_id": "3a59fe157fd4bf5e13d22dfe378294e34c6b4294",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:5324",
+      "name": "パラディソ ららぽーと豊洲店",
+      "address": "東京都江東区豊洲２丁目４－９　アーバンドックららぽーと　豊洲３Ｆ",
+      "brand_name": "その他ブッフェレストラン",
+      "changed_fields": [
+        {
+          "key": "brand_code",
+          "label": "brand_code",
+          "before": "0205",
+          "after": "0220"
+        },
+        {
+          "key": "brand_name",
+          "label": "ブランド",
+          "before": "グランブッフェ",
+          "after": "その他ブッフェレストラン"
+        },
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "グランブッフェ ららぽーと豊洲店",
+          "after": "パラディソ ららぽーと豊洲店"
+        }
+      ]
+    },
+    {
+      "event_id": "2b6fb16c289ca1d3bd27fa52627da614f4c3f565",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8923",
+      "name": "しゃぶ葉 恵比寿駅東口店",
+      "address": "東京都渋谷区恵比寿４丁目３－１　　クイズ恵比寿　３Ｆ",
+      "brand_name": "しゃぶ葉"
+    },
+    {
+      "event_id": "18b067441537fa115f415ab4292270e4b4674d30",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8911",
+      "name": "ガスト そよら飯田アップルロード店（から好し取扱店）",
+      "address": "長野県飯田市鼎一色４５６　　そよら飯田アップルロード別棟１階",
+      "brand_name": "ガスト",
+      "changed_fields": [
+        {
+          "key": "name",
+          "label": "店名",
+          "before": "ガスト そよら飯田アップルロード店",
+          "after": "ガスト そよら飯田アップルロード店（から好し取扱店）"
+        }
+      ]
+    },
+    {
+      "event_id": "188358931532b12f79909b44ab15e40c56908ebf",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:4177",
+      "name": "ガスト 池袋サンシャイン通店（から好し取扱店）",
+      "address": "東京都豊島区東池袋１丁目２０－６　プラザイン池袋ビル１Ｆ",
+      "brand_name": "ガスト"
+    },
+    {
+      "event_id": "14725a00e36c97bda5a86699c1103b3a32f2c9e8",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8925",
+      "name": "ガスト ミュープラット神宮前店（から好し取扱店）",
+      "address": "愛知県名古屋市熱田区三本松町１８番４号",
+      "brand_name": "ガスト"
+    },
+    {
+      "event_id": "0fbb09317cdb75850e5c31fc2026036c840ddbc9",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8926",
+      "name": "ガスト 豊崎ＴＯＭＩＴＯＮ店（から好し取扱店）",
+      "address": "沖縄県豊見城市字豊崎１－４１１",
+      "brand_name": "ガスト"
+    },
+    {
+      "event_id": "0d64853957c16c9aa865d61b56a62242071a2898",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:8922",
+      "name": "くし葉 新静岡セノバ店",
+      "address": "静岡県静岡市葵区鷹匠１丁目１－１　新静岡セノバ５Ｆ",
+      "brand_name": "くし葉"
+    },
+    {
+      "event_id": "06d9a1b1600bccb6376c1d473009b27faf6840ee",
+      "at": "2027-01-01T21:14:50+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "skylark",
+      "issuer_code": "3197",
+      "issuer_name": "すかいらーくホールディングス",
+      "store_id": "official:id:3018",
+      "name": "ガスト 鹿児島城南店（から好し取扱店）",
+      "address": "鹿児島県鹿児島市城南町７－４１番地",
+      "brand_name": "ガスト"
+    },
+    {
+      "event_id": "d6f3ece831585901fb0d099d365c1d95ab1bc70b",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:shop-code:syodai_marugen:6313",
+      "name": "丸源ラーメン モレラ岐阜店",
+      "address": "岐阜県本巣市三橋1100 モレラ岐阜2F",
+      "brand_name": "丸源ラーメン"
+    },
+    {
+      "event_id": "a6107b22b75e0fe049134a0912da1ea3f6b90299",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:shop-code:syodai_marugen:6312",
+      "name": "丸源ラーメン 秋田新国道店",
+      "address": "秋田県秋田市泉南1-1-1",
+      "brand_name": "丸源ラーメン",
+      "changed_fields": [
+        {
+          "key": "phone",
+          "label": "電話",
+          "before": "",
+          "after": "018-827-6187"
+        }
+      ]
+    },
+    {
+      "event_id": "a109197d2a3ea0b11b4647ad95415014d152572f",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:id:2883",
+      "name": "丸源ラーメン 広島八木店",
+      "address": "広島県広島市安佐南区八木2-6-50",
+      "brand_name": "丸源ラーメン",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "広島県広島市安佐南区八木2-6-49",
+          "after": "広島県広島市安佐南区八木2-6-50"
+        }
+      ]
+    },
+    {
+      "event_id": "9d5cd2f088ea318a8593fdc536e4a23174dae914",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "removed",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:id:2896",
+      "name": "お好み焼本舗 伊勢原店",
+      "address": "神奈川県伊勢原市高森1825-2",
+      "brand_name": "お好み焼本舗"
+    },
+    {
+      "event_id": "9c28f7e8b443a7ace27286201cade7b7331a56e9",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:shop-code:syodai_marugen:6311",
+      "name": "丸源ラーメン 秦野店",
+      "address": "神奈川県秦野市平沢382-3",
+      "brand_name": "丸源ラーメン"
+    },
+    {
+      "event_id": "8c723c88d8a8b615e9a1f82cd1bf4a7edc358b64",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:shop-code:yakiniku_king:2404",
+      "name": "焼肉きんぐ 愛媛松前町店",
+      "address": "愛媛県伊予郡松前町恵久美838-1",
+      "brand_name": "焼肉きんぐ",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "愛媛県松前町松前町恵久美837",
+          "after": "愛媛県伊予郡松前町恵久美838-1"
+        }
+      ]
+    },
+    {
+      "event_id": "7ec8a5c425715606be46ccd1194e0c691f8d9d4b",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "added",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:shop-code:rosudo:3202",
+      "name": "熟成肉とんかつロース堂 小田原国府津店",
+      "address": "神奈川県小田原市国府津1-6-6",
+      "brand_name": "熟成肉とんかつ ロース堂"
+    },
+    {
+      "event_id": "410febea57fc0a9a8ad1ed12a2951e9ffda163ec",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:id:2945",
+      "name": "丸源ラーメン 尼崎下坂部店",
+      "address": "兵庫県尼崎市下坂部3-8-20",
+      "brand_name": "丸源ラーメン",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "兵庫県尼崎市下坂部3-8-22",
+          "after": "兵庫県尼崎市下坂部3-8-20"
+        }
+      ]
+    },
+    {
+      "event_id": "12960517a513869f58660407a23ef088f28bab1d",
+      "at": "2027-01-01T20:49:41+09:00",
+      "run_date": "2027-01-01",
+      "kind": "changed",
+      "issuer_id": "monogatari",
+      "issuer_code": "3097",
+      "issuer_name": "物語コーポレーション",
+      "store_id": "official:id:3127",
+      "name": "丸源ラーメン イオンモール甲府昭和店",
+      "address": "山梨県中巨摩郡昭和町飯喰1505-1 イオンモール甲府昭和 1F",
+      "brand_name": "丸源ラーメン",
+      "changed_fields": [
+        {
+          "key": "address",
+          "label": "住所",
+          "before": "山梨県昭和町昭和町飯喰1505-1 イオンモール甲府昭和 1F",
+          "after": "山梨県中巨摩郡昭和町飯喰1505-1 イオンモール甲府昭和 1F"
+        }
+      ]
+    },
     {
       "event_id": "e15c309939874cbb3caabf2aac1b554e61cac347",
       "at": "2026-12-28T22:19:10+09:00",

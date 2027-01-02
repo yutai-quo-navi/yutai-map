@@ -1,6 +1,6 @@
 {
   "source": "https://www.create-restaurants.co.jp/",
-  "generated_at": "2026-12-02T08:00:00+09:00",
+  "generated_at": "2027-01-01T22:06:10+09:00",
   "brands": [
     {
       "name": "AW55",
@@ -188,7 +188,7 @@
     },
     {
       "name": "TANTO TANTO",
-      "eligible_store_count": 7
+      "eligible_store_count": 8
     },
     {
       "name": "TAP9　CIAL横浜",
@@ -248,7 +248,7 @@
     },
     {
       "name": "おもてなしとりよし",
-      "eligible_store_count": 7
+      "eligible_store_count": 6
     },
     {
       "name": "かごの屋",
@@ -728,7 +728,7 @@
     },
     {
       "name": "磯丸水産",
-      "eligible_store_count": 105
+      "eligible_store_count": 104
     },
     {
       "name": "磯丸水産食堂",
@@ -1050,7 +1050,7 @@
     },
     {
       "name": "イタリアンレストラン",
-      "eligible_store_count": 11
+      "eligible_store_count": 12
     },
     {
       "name": "オーガニックカフェ＆レストラン",
@@ -1490,7 +1490,7 @@
     },
     {
       "name": "海鮮居酒屋",
-      "eligible_store_count": 111
+      "eligible_store_count": 110
     },
     {
       "name": "炭焼豚丼",
@@ -1622,7 +1622,7 @@
     },
     {
       "name": "鶏料理専門店",
-      "eligible_store_count": 43
+      "eligible_store_count": 42
     },
     {
       "name": "麻辣湯",

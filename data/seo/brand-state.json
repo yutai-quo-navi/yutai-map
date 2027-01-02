@@ -2,7 +2,7 @@
   "version": 1,
   "issuers": {
     "skylark": {
-      "revision": 25,
+      "revision": 38,
       "brands": [
         {
           "brand_name": "chawan",
@@ -14,11 +14,11 @@
         },
         {
           "brand_name": "くし葉",
-          "store_count": 2
+          "store_count": 3
         },
         {
           "brand_name": "しゃぶ葉",
-          "store_count": 339
+          "store_count": 342
         },
         {
           "brand_name": "じゅうじゅうカルビ",
@@ -30,7 +30,7 @@
         },
         {
           "brand_name": "その他ブッフェレストラン",
-          "store_count": 16
+          "store_count": 17
         },
         {
           "brand_name": "とんから亭",
@@ -54,7 +54,7 @@
         },
         {
           "brand_name": "グランブッフェ",
-          "store_count": 11
+          "store_count": 10
         },
         {
           "brand_name": "ザ ブッフェ",
@@ -66,7 +66,7 @@
         },
         {
           "brand_name": "ステーキガスト",
-          "store_count": 63
+          "store_count": 62
         },
         {
           "brand_name": "ダイナー",
@@ -82,11 +82,11 @@
         },
         {
           "brand_name": "バーミヤン",
-          "store_count": 373
+          "store_count": 375
         },
         {
           "brand_name": "フェスタガーデン",
-          "store_count": 3
+          "store_count": 2
         },
         {
           "brand_name": "フォレスト",
@@ -252,7 +252,7 @@
       ]
     },
     "create": {
-      "revision": 34,
+      "revision": 37,
       "brands": [
         {
           "brand_name": "AW55",
@@ -440,7 +440,7 @@
         },
         {
           "brand_name": "TANTO TANTO",
-          "store_count": 7
+          "store_count": 8
         },
         {
           "brand_name": "TAP9　CIAL横浜",
@@ -500,7 +500,7 @@
         },
         {
           "brand_name": "おもてなしとりよし",
-          "store_count": 7
+          "store_count": 6
         },
         {
           "brand_name": "かごの屋",
@@ -980,7 +980,7 @@
         },
         {
           "brand_name": "磯丸水産",
-          "store_count": 105
+          "store_count": 104
         },
         {
           "brand_name": "磯丸水産食堂",
@@ -1238,7 +1238,7 @@
       ]
     },
     "toridoll": {
-      "revision": 11,
+      "revision": 17,
       "brands": [
         {
           "brand_name": "KNOWS COFFEE",
@@ -1278,11 +1278,11 @@
         },
         {
           "brand_name": "コナズ珈琲",
-          "store_count": 56
+          "store_count": 57
         },
         {
           "brand_name": "丸亀製麺",
-          "store_count": 910
+          "store_count": 913
         },
         {
           "brand_name": "天ぷらまきの",
@@ -1290,7 +1290,7 @@
         },
         {
           "brand_name": "天ぷら定食まきの",
-          "store_count": 8
+          "store_count": 9
         },
         {
           "brand_name": "天丼まきの",
@@ -1298,7 +1298,7 @@
         },
         {
           "brand_name": "晩杯屋",
-          "store_count": 52
+          "store_count": 53
         },
         {
           "brand_name": "焼きたてコッペ製パン",
@@ -1336,11 +1336,11 @@
       ]
     },
     "yoshinoya": {
-      "revision": 39,
+      "revision": 53,
       "brands": [
         {
           "brand_name": "うまげな",
-          "store_count": 18
+          "store_count": 17
         },
         {
           "brand_name": "かるびのとりこ",
@@ -1360,7 +1360,7 @@
         },
         {
           "brand_name": "はなまるうどん",
-          "store_count": 370
+          "store_count": 369
         },
         {
           "brand_name": "ばり嗎",
@@ -1384,7 +1384,7 @@
         },
         {
           "brand_name": "クッキング＆コンフォート",
-          "store_count": 558
+          "store_count": 564
         },
         {
           "brand_name": "テイクアウト・デリバリー専門店",
@@ -1392,7 +1392,7 @@
         },
         {
           "brand_name": "吉野家",
-          "store_count": 678
+          "store_count": 672
         },
         {
           "brand_name": "吉野家×はなまるうどん",
@@ -1421,20 +1421,20 @@
       ]
     },
     "mcd": {
-      "revision": 3105,
+      "revision": 3146,
       "brands": [
         {
           "brand_name": "マクドナルド",
-          "store_count": 3059
+          "store_count": 3082
         }
       ]
     },
     "monogatari": {
-      "revision": 6,
+      "revision": 10,
       "brands": [
         {
           "brand_name": "お好み焼本舗",
-          "store_count": 20
+          "store_count": 19
         },
         {
           "brand_name": "しゃぶとかに 源氏総本店",
@@ -1442,7 +1442,7 @@
         },
         {
           "brand_name": "丸源ラーメン",
-          "store_count": 248
+          "store_count": 250
         },
         {
           "brand_name": "丸福",
@@ -1474,7 +1474,7 @@
         },
         {
           "brand_name": "熟成肉とんかつ ロース堂",
-          "store_count": 1
+          "store_count": 2
         },
         {
           "brand_name": "熟成醤油ラーメン きゃべとん",
@@ -1495,7 +1495,7 @@
       ]
     },
     "matsuya": {
-      "revision": 19,
+      "revision": 26,
       "brands": [
         {
           "brand_name": "松のや",
@@ -1515,7 +1515,7 @@
         },
         {
           "brand_name": "松屋・松のや",
-          "store_count": 488
+          "store_count": 493
         },
         {
           "brand_name": "松屋・松のや・マイカリー食堂",
@@ -2079,7 +2079,7 @@
       ]
     },
     "fujio": {
-      "revision": 9,
+      "revision": 11,
       "brands": [
         {
           "brand_name": "OG CAFE",
@@ -2199,11 +2199,11 @@
         },
         {
           "brand_name": "ローズガーデン",
-          "store_count": 2
+          "store_count": 3
         },
         {
           "brand_name": "串家物語",
-          "store_count": 94
+          "store_count": 93
         },
         {
           "brand_name": "出汁茶漬け",
@@ -2284,7 +2284,7 @@
       ]
     },
     "srs": {
-      "revision": 12,
+      "revision": 14,
       "brands": [
         {
           "brand_name": "CHOJIRO",
@@ -2312,7 +2312,7 @@
         },
         {
           "brand_name": "さん天",
-          "store_count": 34
+          "store_count": 32
         },
         {
           "brand_name": "すし弁慶",
@@ -2401,7 +2401,7 @@
       ]
     },
     "arclands": {
-      "revision": 6,
+      "revision": 10,
       "brands": [
         {
           "brand_name": "Cento per Cento",
@@ -2413,7 +2413,7 @@
         },
         {
           "brand_name": "かつや",
-          "store_count": 501
+          "store_count": 502
         },
         {
           "brand_name": "からあげ縁",
@@ -2421,7 +2421,7 @@
         },
         {
           "brand_name": "からやま",
-          "store_count": 131
+          "store_count": 130
         },
         {
           "brand_name": "ごちとん",
@@ -2876,7 +2876,7 @@
       ]
     },
     "chimney": {
-      "revision": 11,
+      "revision": 27,
       "brands": [
         {
           "brand_name": "66洋食",
@@ -3045,15 +3045,15 @@
       ]
     },
     "ringerhut": {
-      "revision": 5,
+      "revision": 11,
       "brands": [
         {
           "brand_name": "リンガーハット",
-          "store_count": 545
+          "store_count": 546
         },
         {
           "brand_name": "濵かつ",
-          "store_count": 81
+          "store_count": 82
         },
         {
           "brand_name": "長崎卓袱浜勝",
